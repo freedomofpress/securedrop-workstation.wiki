@@ -46,11 +46,43 @@ Prerequisites:
 
 ##### Preview
 
+- when **Download** is clicked on a submission:
+  - [ ] the submission is downloaded and decrypted
+  - [ ] the Download button is replaced with **Print** and **Export** options
+  - [ ] the submission filename is displayed.
+- For a DOC submission:
+   - [ ] when the submission filename is clicked, a disposable VM (dispVM) is started.
+   - [ ] after the dispVM starts, the submission is displayed in OpenOffice
+   - [ ] when OpenOffice is closed, the dispVM shuts down
+- For a PDF submission:
+   - [ ] when the submission filename is clicked, a dispVM is started.
+   - [ ] after the dispVM starts, the submission is displayed in evince
+   - [ ] when evince is closed, the dispVM shuts down
+- For a JPEG submission:
+   - [ ] when the submission filename is clicked, a dispVM is started.
+   - [ ] after the dispVM starts, the submission is displayed in Image Viewer
+   - [ ] when evince is closed, the dispVM shuts down
+  
 ##### Export
+- When **Export** is first clicked on a submission:
+  - [ ] the "Preparing to export..." message is displayed
+  - [ ] the `sd-devices` VM is started
+  - [ ] the user is prompted to insert an Export USB
+  - [ ] On clicking **Cancel**, the prompt closes and the file is not exported
+- When **Export** is clicked on the submission again:
+  - [ ] the "Preparing to export..." message is displayed
+  - [ ] the user is prompted to insert an Export USB
+  - When the user inserts an invalid Export USB and clicks **OK**:
+    - [ ] a message is displayed indicating that the Export USB is invalid and the file is not exported
+- When **Export** is clicked on the submission again:
+  - [ ] the "Preparing to export..." message is displayed
+  - [ ] the user is prompted to insert an Export USB
+  - When the user inserts a valid Export USB and clicks **OK**:
+    - [ ] the file is saved to the Export USB and a success message is displayed
 
 ##### Print
 
 ### Scenario: Offline mode without existing data
 
-### Offline with data
+### Scenario: Offline mode with existing data.
 
