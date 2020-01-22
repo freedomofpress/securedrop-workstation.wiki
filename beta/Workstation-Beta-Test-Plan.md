@@ -65,8 +65,8 @@ Prerequisites:
   
 ##### Export
 
-Prerequisites:
-- the `sd-devices` VM is not running
+  Prerequisites:
+  - the `sd-devices` VM is not running (shut down manually if necessary)
 
 - When **Export** is first clicked on a submission:
   - [ ] the "Preparing to export..." message is displayed
@@ -93,8 +93,8 @@ Prerequisites:
 
 ##### Print
 
-Prerequisites:
-- the `sd-devices` VM is not running (shut down manually if necessary)
+  Prerequisites:
+  - the `sd-devices` VM is not running (shut down manually if necessary)
 
 ### Scenario: Offline mode without existing data
 
