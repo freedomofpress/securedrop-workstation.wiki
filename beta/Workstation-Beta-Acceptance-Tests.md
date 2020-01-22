@@ -30,15 +30,24 @@
   - [ ] source data is downloaded and source list is populated
   - [ ] user is prompted for GPG key access
   - [ ] submissions and replies are decrypted
-- when a source is selectd in source list:
+- when a source is selected in source list:
   - [ ] message panel is populated with source conversation 
   - [ ] a source message containing HTML is displayed as unformatted text
   - [ ] source submissions have an active **Download** button
   - [ ] source submission compressed file size is displayed accurately
+- when the upper right 3-dot button is clicked:
+  - [ ] a menu is displayed with a **delete source account** option
+  - when **delete source account** is selected:
+    - [ ] the source is deleted from the source list and the right-hand panel is blanked
+    - [ ] the source is deleted from the server and not restored on next sync
+    - [ ] source submissions and messages are removed from the client's data directory
+- when a source is starred in source list, and the client is closed and reopened in Online mode:
+  - [ ] the source is still starred in the source list
 
 #### Replies
 
 - when a source is selected in the source list:
+  - [ ] the reply panel is available for use and there is no message asking the user to sign in
   - [ ] a reply can be added to the conversations
   - [ ] a reply containing HTML is displayed as unformatted text
   - [ ] two replies added immediately after each other are ordered correctly
