@@ -13,6 +13,7 @@
 > - server is available and contains source test data
 > - access to sd-gpg keyring has not been previously granted
 > - client data directory is empty
+> - the `sd-devices` VM is not running (shut down manually if necessary)
 
 #### Login
 
@@ -65,10 +66,6 @@
   
 ##### Export
 
-
-> Prerequisites:
-> - the `sd-devices` VM is not running (shut down manually if necessary)
-
 - When **Export** is first clicked on a submission:
   - [ ] the "Preparing to export..." message is displayed
   - [ ] the `sd-devices` VM is started
@@ -79,7 +76,7 @@
   - [ ] the user is prompted to insert an Export USB
   - When the user inserts an invalid Export USB, attaches it to the sd-devices VM and clicks **OK**:
     - [ ] a message is displayed indicating that the Export USB is invalid and
-    the user is prompted to insert 
+    the user is prompted to insert a valid device
 - When **Export** is clicked on the submission again:
   - [ ] the "Preparing to export..." message is displayed
   - [ ] the user is prompted to insert an Export USB
@@ -96,8 +93,30 @@
 
 > Prerequisites:
 > - the `sd-devices` VM is not running (shut down manually if necessary)
+> - a supported printer is available, but not attached.
+
+- When the user clicks **Print** on a downloaded submission:
+  - [ ] a "Preparing to print..." message is displayed
+  - [ ] the user is prompted to connect a supported printer
+- When the user connects a printer, attaches it to the `sd-devices` VM, and clicks **Continue**:
+  - [ ] a "Printing..." message is displayed
+  - [ ] the X Printer Panel dialog is displayed with the printer selected
+- When the user clicks **Print** in the X Printer Panel:
+  - [ ] the submission is printed successflly.
 
 ### Scenario: Offline mode without existing data
 
-### Scenario: Offline mode with existing data.
+> Prerequisites:
+> 
+> - server is available and contains source test data
+> - access to sd-gpg keyring has not been previously granted
+> - client data directory is empty
+
+### Scenario: Offline mode with existing data, to Online mode
+
+> Prerequisites:
+> 
+> - server is available and contains source test data
+> - access to sd-gpg keyring has not been previously granted
+> - client data directory is synced with server in a previous login
 
