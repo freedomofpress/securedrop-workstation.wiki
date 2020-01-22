@@ -97,6 +97,7 @@
 
 - When the user clicks **Print** on a downloaded submission:
   - [ ] a "Preparing to print..." message is displayed
+  - [ ] the `sd-devices`VM is started
   - [ ] the user is prompted to connect a supported printer
 - When the user connects a printer, attaches it to the `sd-devices` VM, and clicks **Continue**:
   - [ ] a "Printing..." message is displayed
