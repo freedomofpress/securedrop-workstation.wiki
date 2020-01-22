@@ -64,6 +64,10 @@ Prerequisites:
    - [ ] when evince is closed, the dispVM shuts down
   
 ##### Export
+
+Prerequisites:
+- the `sd-devices` VM is not running
+
 - When **Export** is first clicked on a submission:
   - [ ] the "Preparing to export..." message is displayed
   - [ ] the `sd-devices` VM is started
@@ -72,15 +76,25 @@ Prerequisites:
 - When **Export** is clicked on the submission again:
   - [ ] the "Preparing to export..." message is displayed
   - [ ] the user is prompted to insert an Export USB
-  - When the user inserts an invalid Export USB and clicks **OK**:
-    - [ ] a message is displayed indicating that the Export USB is invalid and the file is not exported
+  - When the user inserts an invalid Export USB, attaches it to the sd-devices VM and clicks **OK**:
+    - [ ] a message is displayed indicating that the Export USB is invalid and
+    the user is prompted to insert 
 - When **Export** is clicked on the submission again:
   - [ ] the "Preparing to export..." message is displayed
   - [ ] the user is prompted to insert an Export USB
-  - When the user inserts a valid Export USB and clicks **OK**:
-    - [ ] the file is saved to the Export USB and a success message is displayed
+  - When the user inserts a valid Export USB, attaches it to the sd-devices VM, and clicks **OK**:
+    - [ ] the user is prompted for the Export USB's password
+  - When the user enters an invalid Export USB password and clicks **Submit**:
+    - [ ] a failure message is displayed and the user is prompted to enter the password again
+  - When the user enters an valid Export USB password and clicks **Submit**:
+    - [ ] the file is saved to the Export USB
+- When the user detaches the Export USB and mounts it on another VM or computer:
+  - [ ] the decrypted submission is available in on the Export USB, in a directory `sd-export-<timestamp>/export_data`
 
 ##### Print
+
+Prerequisites:
+- the `sd-devices` VM is not running (shut down manually if necessary)
 
 ### Scenario: Offline mode without existing data
 
