@@ -14,6 +14,7 @@
 > - access to sd-gpg keyring has not been previously granted
 > - client data directory is empty
 > - the `sd-devices` VM is not running (shut down manually if necessary)
+> - a supported printer is available, but not attached.
 
 #### Login
 
@@ -100,10 +101,6 @@
 
 ##### Print
 
-> Prerequisites:
-> - the `sd-devices` VM is not running (shut down manually if necessary)
-> - a supported printer is available, but not attached.
-
 - When the user clicks **Print** on a downloaded submission:
   - [ ] a "Preparing to print..." message is displayed
   - [ ] the `sd-devices`VM is started
@@ -119,14 +116,33 @@
 > Prerequisites:
 > 
 > - server is available and contains source test data
-> - access to sd-gpg keyring has not been previously granted
 > - client data directory is empty
 
-### Scenario: Offline mode with existing data, to Online mode
+#### Offline Startup
+
+- [ ] when application is started, login window is displayed
+- [ ] when user clicks **Work Offline**, login window closes and main window opens
+
+#### Offline mode - sign in
+
+- after startup:
+  - [ ] there is no sync attempt with the server
+  - [ ] the source list is empty
+- When the user clicks the top-left user icon and chooses **Sign in**:
+  - [ ] the login window is displayed over the main window
+- When the user enters valid login details and clicks **Log in**:
+  - [ ] the login window closes
+  - [ ] The user icon is updated to reflect the user's details
+  - [ ] the client is synced with the server and the source list is updated
+
+### Scenario: Offline mode with existing data
 
 > Prerequisites:
 > 
 > - server is available and contains source test data
 > - access to sd-gpg keyring has not been previously granted
-> - client data directory is synced with server in a previous login
+> - client data directory has been synced with server in a previous login
+> - the `sd-devices` VM is not running (shut down manually if necessary)
+> - a supported printer is available, but not attached.
+
 
