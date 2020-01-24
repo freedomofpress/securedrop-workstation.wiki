@@ -2,8 +2,6 @@
 
 ## Qubes scenarios
 
-## Updater scenarios
-
 ## Client scenarios
 
 ### Scenario: Online mode
@@ -15,15 +13,18 @@
 > - client data directory is empty
 > - the `sd-devices` VM is not running (shut down manually if necessary)
 > - a supported printer is available, but not attached.
+> - all VMs are up-to-date
 
 #### Login
 
-- [ ] when application is started, login window is displayed
-- [ ] show/hide password functionality works
-- [ ] incorrect password cannot log in
-- [ ] invalid 2FA token cannot log in
-- [ ] 2FA immediate reuse cannot log in
-- [ ] valid credentials and 2FA can log in
+- [ ] when SecureDrop desktop icon is double-clicked, preflight updater is displayed
+- [ ] After preflight updater runs, when user clicks **Continue**, login dialog is displayed
+- In login dialog:
+  - [ ] show/hide password functionality works
+  - [ ] incorrect password cannot log in
+  - [ ] invalid 2FA token cannot log in
+  - [ ] 2FA immediate reuse cannot log in
+  - [ ] valid credentials and 2FA can log in
 
 #### Sources
 
@@ -32,14 +33,14 @@
   - [ ] user is prompted for GPG key access
   - [ ] submissions and replies are decrypted
 - when a source is selected in source list:
-  - [ ] message panel is populated with source conversation 
+  - [ ] conversation view is populated with source conversation 
   - [ ] a source message containing HTML is displayed as unformatted text
   - [ ] source submissions have an active **Download** button
   - [ ] source submission compressed file size is displayed accurately
 - when the upper right 3-dot button is clicked:
   - [ ] a menu is displayed with a **delete source account** option
   - when **delete source account** is selected:
-    - [ ] the source is deleted from the source list and the right-hand panel is blanked
+    - [ ] the source is deleted from the source list and the converation view is blanked
     - [ ] the source is deleted from the server and not restored on next sync
     - [ ] source submissions and messages are removed from the client's data directory
 - when a source is starred in source list, and the client is closed and reopened in Online mode:
@@ -111,38 +112,82 @@
 - When the user clicks **Print** in the X Printer Panel:
   - [ ] the submission is printed successflly.
 
+#### Closing the client
+
+- When the user clicks the main window close button:
+  - [ ] the client exits.
+
 ### Scenario: Offline mode without existing data
 
 > Prerequisites:
 > 
 > - server is available and contains source test data
+> - test data includes at least one previously downloaded submission 
+> - test data includes at least one undownloaded submission
 > - client data directory is empty
+> - the `sd-devices` VM is not running (shut down manually if necessary)
+> - a supported printer is available, but not attached.
 
-#### Offline Startup
+#### Offline to Online
 
-- [ ] when application is started, login window is displayed
-- [ ] when user clicks **Work Offline**, login window closes and main window opens
-
-#### Offline mode - sign in
-
+- [ ] When SecureDrop desktop icon is double-clicked, preflight updater is displayed
+- [ ] After preflight updater runs, when user clicks **Continue**, login dialog is displayed
+- [ ] When user clicks **Work Offline**, login dialog closes and main window opens
 - after startup:
   - [ ] there is no sync attempt with the server
   - [ ] the source list is empty
 - When the user clicks the top-left user icon and chooses **Sign in**:
-  - [ ] the login window is displayed over the main window
+  - [ ] the login dialog is displayed over the main window
 - When the user enters valid login details and clicks **Log in**:
-  - [ ] the login window closes
+  - [ ] the login dialog closes
   - [ ] The user icon is updated to reflect the user's details
   - [ ] the client is synced with the server and the source list is updated
+- When the user selects a source with submissions from the source list:
+  - [ ] the conversation view is populated with the source conversation
+  - [ ] the reply panel is active
+  - [ ] a reply can be sent to the source
+  - [ ] a submission can be downloaded
+  - [ ] a downloaded submission can be exported 
+- When the user clicks the main window close button:
+  - [ ] the client exits.
 
 ### Scenario: Offline mode with existing data
 
 > Prerequisites:
 > 
 > - server is available and contains source test data
-> - access to sd-gpg keyring has not been previously granted
+> - test data includes at least one previously downloaded submission 
+> - test data includes at least one undownloaded submission
 > - client data directory has been synced with server in a previous login
 > - the `sd-devices` VM is not running (shut down manually if necessary)
 > - a supported printer is available, but not attached.
 
+#### Offline to Online
 
+- [ ] When SecureDrop desktop icon is double-clicked, preflight updater is displayed
+- [ ] After preflight updater runs, when user clicks **Continue**, login dialog is displayed
+- [ ] When user clicks **Work Offline**, login dialog closes and main window opens
+- after startup:
+  - [ ] there is no sync attempt with the server
+  - [ ] the source list is populated with contents of last server sync
+- When the user selects a source with submissions from the source list:
+  - [ ] the conversation view is populated with the source conversation
+  - [ ] the reply panel is inactive, with a "Sign in" message
+  - [ ] a previously downloaded submission can be exported 
+  - [ ] a previously downloaded submission can be printed
+  - [ ] When the user clicks **Download** on an undownloaded submission, a message is displayed instructing the user to sign in to perform the download
+- When the user clicks the top-left user icon and chooses **Sign in**:
+  - [ ] the login dialog is displayed over the main window
+- When the user enters valid login details and clicks **Log in**:
+  - [ ] the login dialog closes
+  - [ ] The user icon is updated to reflect the user's details
+  - [ ] source data is synced with the server
+- When the user selects a source with submissions from the source list:
+  - [ ] the conversation view is populated with the source conversation
+  - [ ] the reply panel is active
+  - [ ] When the user replies to a source, the reply is added to the source conversation
+  - [ ] When the user clicks **Download** on an undownloaded submission, the submission is downloaded and decrypted
+  - [ ]  When the user clicks **Export** on a submission, the export process can be completed
+  - [ ]  When the user clicks **Print** on a submission, the print process can be completed
+- When the user clicks the main window close button:
+  - [ ] the client exits.
