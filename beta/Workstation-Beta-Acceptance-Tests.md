@@ -6,7 +6,7 @@
 
 ### Scenario: Online mode
 
-> Prerequisites:
+> **Prerequisites:**
 > 
 > - server is available and contains source test data
 > - access to sd-gpg keyring has not been previously granted
@@ -29,9 +29,12 @@
 #### Sources
 
 - after valid login:
+  - [ ] the login dialog closes
   - [ ] source data is downloaded and source list is populated
   - [ ] user is prompted for GPG key access
   - [ ] submissions and replies are decrypted
+  - [ ] the source list is displayed but no sources are selected by default
+  - [ ] the conversation view is not populated
 - when a source is selected in source list:
   - [ ] conversation view is populated with source conversation 
   - [ ] a source message containing HTML is displayed as unformatted text
@@ -119,7 +122,7 @@
 
 ### Scenario: Offline mode without existing data
 
-> Prerequisites:
+> **Prerequisites:**
 > 
 > - server is available and contains source test data
 > - test data includes at least one previously downloaded submission 
@@ -153,7 +156,7 @@
 
 ### Scenario: Offline mode with existing data
 
-> Prerequisites:
+> **Prerequisites:**
 > 
 > - server is available and contains source test data
 > - test data includes at least one previously downloaded submission 
@@ -191,3 +194,32 @@
   - [ ]  When the user clicks **Print** on a submission, the print process can be completed
 - When the user clicks the main window close button:
   - [ ] the client exits.
+
+
+### Scenario: Client and Journalist Interface both in use
+
+> **Note:** this scenario requires access to the *Journalist Interface* (JI) via 
+> Tor Browser. If the scenario is being tested on Qubes, the JI address can be found
+> in `sd-whonix` in `/usr/local/etc/torrc.d/50_user.conf`. The `sd-proxy` VM includes
+> Tor Browser, and can be used to access the JI without config changes.
+
+> **Prerequisites:**
+> 
+> - server is available and contains source test data
+> - client data directory is empty
+
+#### Login
+
+- [ ] when SecureDrop desktop icon is double-clicked, preflight updater is displayed
+- [ ] After preflight updater runs, when user clicks **Continue**, login dialog is displayed
+- after valid login to client:
+  - [ ] the login dialog closes
+  - [ ] source data is downloaded and source list is populated
+  - [ ] user is prompted for GPG key access
+  - [ ] submissions and replies are decrypted
+  - [ ] the source list is displayed but no sources are selected by default
+  - [ ] the conversation view is not populated
+- when the JI address is visited in Tor Browser:
+  - [ ] JI login page is displayed
+- after valid login to JI using same account as for client:
+  - [ ] sources page is displayed, containing the same sources as the client (order may differ)
