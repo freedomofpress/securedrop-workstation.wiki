@@ -63,8 +63,8 @@
   - [ ] the submission filename is displayed.
 - For a DOC submission:
    - [ ] when the submission filename is clicked, a disposable VM (dispVM) is started.
-   - [ ] after the dispVM starts, the submission is displayed in OpenOffice
-   - [ ] when OpenOffice is closed, the dispVM shuts down
+   - [ ] after the dispVM starts, the submission is displayed in LibreOffice
+   - [ ] when LibreOffice is closed, the dispVM shuts down
 - For a PDF submission:
    - [ ] when the submission filename is clicked, a dispVM is started.
    - [ ] after the dispVM starts, the submission is displayed in evince
