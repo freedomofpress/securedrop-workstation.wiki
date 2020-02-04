@@ -244,4 +244,6 @@
   - [ ] the message files are deleted from the client data directory
 - when a source is deleted in the JI:
   - [ ] the source is no longer listed in the client after next sync
- - [ ] files associated with the source are no longer present in the  client data directory
+  - [ ] files associated with the source are no longer present in the  client data directory
+- when a source is deleted in the client:
+  - [ ] the source is no longer listed in the JI after a page reload
