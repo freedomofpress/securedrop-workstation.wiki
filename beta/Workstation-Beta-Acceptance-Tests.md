@@ -223,3 +223,25 @@
   - [ ] JI login page is displayed
 - after valid login to JI using same account as for client:
   - [ ] sources page is displayed, containing the same sources as the client (order may differ)
+
+#### Sources, replies, submissions
+
+- when a source is starred in the client:
+  - [ ] the source is also starred in the JI after a page reload
+- when a starred source is unstarred in the JI:
+  - [ ] the source is also unstarred in the client after next sync.
+- when a reply is sent to a source via the client:
+ - [ ] the reply is visible in the JI and can be viewed by the source in the Source Interface
+- when a reply is sent to a source via the JI:
+  - [ ] the reply is visible in the source conversation view after next sync
+- when a reply is deleted by a source:
+  - [ ] the reply is flagged as having being read in the client
+- when an individual file submission is deleted in the JI:
+  - [ ] the submission is no longer listed in the conversation view
+  - [ ] the submission files are deleted from the client data directory
+- when an individual message is deleted in the JI:
+  - [ ] the message is no longer listed in the conversation view
+  - [ ] the message files are deleted from the client data directory
+- when a source is deleted in the JI:
+  - [ ] the source is no longer listed in the client after next sync
+ - [ ] files associated with the source are no longer present in the  client data directory
