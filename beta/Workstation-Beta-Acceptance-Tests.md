@@ -1,6 +1,29 @@
 # SecureDrop Workstation test scenarios
 
 ## Qubes scenarios
+Some of these may be a bit time-consuming, we could have a subset of users test these specific scenarios
+
+#### Verify mime handling in sd-app
+- [ ] Behavior in client (e.g. mailto, http:// link w/ modified client that disables escaping)
+- [ ] Review default mime handler apps in sd-app
+
+#### Verify mime handling in `sd-viewer`
+- [ ] Review default mime handler apps in `sd-viewer`
+- [ ] Send a .desktop file that execute code, see what happens
+- [ ] Check macro execution default policy in libreoffice
+
+#### Packages
+- [ ] Ensure reproducibility of workstation packages: review hashes/diffoscope of Workstation Python packages (client, proxy, log, export), given wheels on pypi mirror.
+
+### RPC Policies
+- [ ] Final audit of Qubes RPC policies
+#### Hardware/virtualization
+- [ ] If VT-d is disabled in BIOS, does everything still work?
+- [ ] Can we detect if VT-d is enabled in dom0
+- [ ] Can we check if Hyperthreading is disabled in dom0
+
+#### Archive handling
+- [ ] What happens when a zip archive is submitted to the source interface?
 
 ## Client scenarios
 
