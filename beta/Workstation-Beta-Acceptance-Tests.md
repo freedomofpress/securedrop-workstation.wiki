@@ -24,7 +24,9 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 
 #### Archive handling
 - [ ] What happens when a zip archive is submitted to the source interface?
-
+#### Logging
+- [ ] Logs are send to sd-log VM
+- [ ] No sensitive information is stored in sd-log
 ## Client scenarios
 
 ### Scenario: Online mode
