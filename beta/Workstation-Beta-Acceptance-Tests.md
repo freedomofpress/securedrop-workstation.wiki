@@ -18,8 +18,6 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 ### RPC Policies
 - [ ] Final audit of Qubes RPC policies
 #### Hardware/virtualization
-- [ ] If VT-d is disabled in BIOS, does everything still work?
-- [ ] Can we detect if VT-d is enabled in dom0
 - [ ] Can we check if Hyperthreading is disabled in dom0
 
 #### Archive handling
