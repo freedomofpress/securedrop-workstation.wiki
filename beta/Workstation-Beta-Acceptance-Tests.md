@@ -270,3 +270,12 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
   - [ ] files associated with the source are no longer present in the  client data directory
 - when a source is deleted in the client:
   - [ ] the source is no longer listed in the JI after a page reload
+
+
+### Scenario: Large dataset
+
+> **Prerequisites:**
+> 
+> - server is available and contains large source test dataset (>100 sources)
+> - client data directory is empty
+
