@@ -1,6 +1,6 @@
 # SecureDrop Workstation test scenarios
 
-## Qubes scenarios
+## Qubes scenarios - note to be split up among the team, do not run all these tests in regular testing (unless you realllly want to :))
 Some of these may be a bit time-consuming, we could have a subset of users test these specific scenarios
 
 #### Verify mime handling in sd-app
