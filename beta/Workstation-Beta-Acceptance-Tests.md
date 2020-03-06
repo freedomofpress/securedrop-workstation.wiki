@@ -257,8 +257,6 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
  - [ ] the reply is visible in the JI and can be viewed by the source in the Source Interface
 - when a reply is sent to a source via the JI:
   - [ ] the reply is visible in the source conversation view after next sync
-- when a reply is deleted by a source:
-  - [ ] the reply is flagged as having being read in the client
 - when an individual file submission is deleted in the JI:
   - [ ] the submission is no longer listed in the conversation view
   - [ ] the submission files are deleted from the client data directory
