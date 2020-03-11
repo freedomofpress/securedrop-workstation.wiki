@@ -67,7 +67,7 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 - when the upper right 3-dot button is clicked:
   - [ ] a menu is displayed with a **delete source account** option
   - when **delete source account** is selected:
-    - [ ] the source is deleted from the source list and the converation view is blanked
+    - [ ] the source is deleted from the source list and the conversation view is blanked
     - [ ] the source is deleted from the server and not restored on next sync
     - [ ] source submissions and messages are removed from the client's data directory
 - when a source is starred in source list, and the client is closed and reopened in Online mode:
