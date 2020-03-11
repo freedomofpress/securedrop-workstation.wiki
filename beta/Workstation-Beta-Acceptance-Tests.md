@@ -37,6 +37,7 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 > - the `sd-devices` VM is not running (shut down manually if necessary)
 > - a supported printer is available, but not attached.
 > - all VMs are up-to-date
+> - test instance contains several sources, including some with files & some with HTML characters in messages
 
 #### Login
 
