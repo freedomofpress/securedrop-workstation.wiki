@@ -45,8 +45,8 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 - In login dialog:
   - [ ] show/hide password functionality works
   - [ ] incorrect password cannot log in
+  - [ ] 2FA reuse cannot log in after password failure
   - [ ] invalid 2FA token cannot log in
-  - [ ] 2FA immediate reuse cannot log in
   - [ ] valid credentials and 2FA can log in
 
 #### Sources
