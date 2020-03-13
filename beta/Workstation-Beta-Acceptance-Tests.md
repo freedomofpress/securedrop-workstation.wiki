@@ -263,7 +263,7 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
   - [ ] the submission files are deleted from the client data directory
 - when an individual message is deleted in the JI:
   - [ ] the message is no longer listed in the conversation view
-  - [ ] the message files are deleted from the client data directory
+  - [ ] the messages are deleted from the client database
 - when a source is deleted in the JI:
   - [ ] the source is no longer listed in the client after next sync
   - [ ] files associated with the source are no longer present in the  client data directory
