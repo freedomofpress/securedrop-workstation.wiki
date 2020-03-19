@@ -1,5 +1,11 @@
 # SecureDrop Workstation test scenarios
 
+For some scenarios, it can be helpful to have a VM with Tor Browser that can access the Journalist Interface. This one-line command in `dom0` will create an `sd-research` VM for this purpose:
+
+```
+qvm-create --template whonix-ws-15 --property netvm=sd-whonix --label orange sd-research
+```
+
 ## Qubes scenarios - note to be split up among the team, do not run all these tests in regular testing (unless you realllly want to :))
 Some of these may be a bit time-consuming, we could have a subset of users test these specific scenarios
 
