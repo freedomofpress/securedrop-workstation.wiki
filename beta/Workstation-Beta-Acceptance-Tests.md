@@ -6,6 +6,8 @@ For some scenarios, it can be helpful to have a VM with Tor Browser that can acc
 qvm-create --template whonix-ws-15 --property netvm=sd-whonix --label orange sd-research
 ```
 
+The netvm setting will prevent the `make clean` or `securedrop-admin --uninstall` tasks from working. In order to uninstall, run `qvm-prefs sd-research netvm sys-whonix`, which will allow `sd-whonix` to be removed completely.
+
 ## Qubes scenarios - note to be split up among the team, do not run all these tests in regular testing (unless you realllly want to :))
 Some of these may be a bit time-consuming, we could have a subset of users test these specific scenarios
 
