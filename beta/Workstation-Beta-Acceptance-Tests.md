@@ -87,6 +87,8 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
   - [ ] the reply panel is available for use and there is no message asking the user to sign in
   - [ ] a reply can be added to the conversations
   - [ ] a reply containing HTML is displayed as unformatted text
+  - [ ] a reply with a single string of characters longer than 100 chars is displayed correctly
+  - [ ] a reply with a line longer than 100 chars is displayed correctly
   - [ ] two replies added immediately after each other are ordered correctly
  
 #### Submissions
