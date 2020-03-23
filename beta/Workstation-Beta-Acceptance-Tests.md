@@ -16,9 +16,9 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 - [ ] Review default mime handler apps in sd-app
 
 #### Verify mime handling in `sd-viewer`
-- [ ] Review default mime handler apps in `sd-viewer`
-- [ ] Send a .desktop file that execute code, see what happens
-- [ ] Check macro execution default policy in libreoffice
+- [x] Review default mime handler apps in `sd-viewer` - @emkll has tested
+- [x] Send a .desktop file that execute code, see what happens - @emkll has tested
+- [x] Check macro execution default policy in libreoffice - @emkll has tested
 
 #### Packages
 - [ ] Ensure reproducibility of workstation packages: review hashes/diffoscope of Workstation Python packages (client, proxy, log, export), given wheels on pypi mirror.
@@ -30,9 +30,10 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 
 #### Archive handling
 - [ ] What happens when a zip archive is submitted to the source interface?
+
 #### Logging
 - [ ] Logs are send to sd-log VM
-- [ ] No sensitive information is stored in sd-log
+- [ ] No sensitive information is stored in sd-log - @redshiftzero has reviewed, review of resulting logging changes in progress
 ## Client scenarios
 
 ### Scenario: Online mode
