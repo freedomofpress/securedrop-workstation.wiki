@@ -26,7 +26,7 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 ### RPC Policies
 - [ ] Final audit of Qubes RPC policies
 #### Hardware/virtualization
-- [ ] Can we check if Hyperthreading is disabled in dom0
+- [ ] Can we check if Hyperthreading is disabled in dom0 - see:  https://github.com/freedomofpress/securedrop-workstation/issues/257#issuecomment-582984346
 
 #### Archive handling
 - [ ] What happens when a zip archive is submitted to the source interface?
