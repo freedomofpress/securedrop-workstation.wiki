@@ -21,7 +21,7 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 - [x] Check macro execution default policy in libreoffice - @emkll has tested
 
 #### Packages
-- [ ] Ensure reproducibility of workstation packages: review hashes/diffoscope of Workstation Python packages (client, proxy, log, export), given wheels on pypi mirror.
+- [x] Ensure reproducibility of workstation packages: review hashes/diffoscope of Workstation Python packages (client, proxy, log, export), given wheels on pypi mirror. - done, see: https://github.com/freedomofpress/securedrop-debian-packaging/pull/156
 
 ### RPC Policies
 - [ ] Final audit of Qubes RPC policies
