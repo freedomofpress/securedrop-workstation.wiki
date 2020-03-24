@@ -24,7 +24,7 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 - [x] Ensure reproducibility of workstation packages: review hashes/diffoscope of Workstation Python packages (client, proxy, log, export), given wheels on pypi mirror. - done, see: https://github.com/freedomofpress/securedrop-debian-packaging/pull/156
 
 ### RPC Policies
-- [ ] Final audit of Qubes RPC policies
+- [x] Final audit of Qubes RPC policies - done, filed followup https://github.com/freedomofpress/securedrop-workstation/issues/509 but no release-blocking issues found
 #### Hardware/virtualization
 - [ ] Can we check if Hyperthreading is disabled in dom0 - see:  https://github.com/freedomofpress/securedrop-workstation/issues/257#issuecomment-582984346
 
@@ -33,7 +33,7 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 
 #### Logging
 - [ ] Logs are send to sd-log VM
-- [ ] No sensitive information is stored in sd-log - @redshiftzero has reviewed, review of resulting logging changes in progress
+- [x] No sensitive information is stored in sd-log - @redshiftzero has reviewed, review of resulting logging changes are merged
 ## Client scenarios
 
 ### Scenario: Online mode
