@@ -1,5 +1,7 @@
 # SecureDrop Workstation test scenarios
 
+Some scenarios require a supported printer. We're tracking compatible printers available to team members [here](https://docs.google.com/spreadsheets/d/1KN8L7vF6mQyfzhZTvmlUvY5USQrMy4n8HgihoymnH5k/edit#gid=0).
+
 For some scenarios, it can be helpful to have a VM with Tor Browser that can access the Journalist Interface. This one-line command in `dom0` will create an `sd-research` VM for this purpose:
 
 ```
