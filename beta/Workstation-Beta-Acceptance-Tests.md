@@ -44,7 +44,7 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 > 
 > - server is available and contains source test data
 > - access to sd-gpg keyring has not been previously granted
-> - client data directory is empty
+> - `~/.securedrop_client/data` in `sd-app` is empty, and `~/.securedrop_client/svs.sqlite` does not exist (do not delete the entire `~/.securedrop_client` directory)
 > - the `sd-devices` VM is not running (shut down manually if necessary)
 > - a supported printer is available, but not attached.
 > - all VMs are up-to-date
@@ -164,7 +164,7 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 > - server is available and contains source test data
 > - test data includes at least one previously downloaded submission 
 > - test data includes at least one undownloaded submission
-> - client data directory is empty
+> - `~/.securedrop_client/data` in `sd-app` is empty, and `~/.securedrop_client/svs.sqlite` does not exist (do not delete the entire `~/.securedrop_client` directory)
 > - the `sd-devices` VM is not running (shut down manually if necessary)
 > - a supported printer is available, but not attached.
 
