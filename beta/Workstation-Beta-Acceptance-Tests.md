@@ -257,6 +257,10 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
  - [ ] the reply is visible in the JI and can be viewed by the source in the Source Interface
 - when a reply is sent to a source via the JI:
   - [ ] the reply is visible in the source conversation view after next sync
+- when the journalist account used to reply is deleted by an admin in the JI:
+  - [ ] the next sync is successful
+  - [ ] the reply is visible in the conversation view
+  - [ ] the journalist's details are deleted from the client database
 - when a reply is deleted by a source:
   - [ ] the reply is flagged as having being read in the client
 - when an individual file submission is deleted in the JI:
