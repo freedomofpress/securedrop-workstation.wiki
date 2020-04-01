@@ -1,6 +1,16 @@
 # SecureDrop Workstation test scenarios
 
-## Qubes scenarios
+Some scenarios require a supported printer. We're tracking compatible printers available to team members [here](https://docs.google.com/spreadsheets/d/1KN8L7vF6mQyfzhZTvmlUvY5USQrMy4n8HgihoymnH5k/edit#gid=0).
+
+For some scenarios, it can be helpful to have a VM with Tor Browser that can access the Journalist Interface. This one-line command in `dom0` will create an `sd-research` VM for this purpose:
+
+```
+qvm-create --template whonix-ws-15 --property netvm=sd-whonix --label orange sd-research
+```
+
+The netvm setting will prevent the `make clean` or `securedrop-admin --uninstall` tasks from working. In order to uninstall, run `qvm-prefs sd-research netvm sys-whonix`, which will allow `sd-whonix` to be removed completely.
+
+## Qubes scenarios - note to be split up among the team, do not run all these tests in regular testing (unless you realllly want to :))
 Some of these may be a bit time-consuming, we could have a subset of users test these specific scenarios
 
 #### Verify mime handling in sd-app
@@ -8,23 +18,24 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 - [ ] Review default mime handler apps in sd-app
 
 #### Verify mime handling in `sd-viewer`
-- [ ] Review default mime handler apps in `sd-viewer`
-- [ ] Send a .desktop file that execute code, see what happens
-- [ ] Check macro execution default policy in libreoffice
+- [x] Review default mime handler apps in `sd-viewer` - @emkll has tested
+- [x] Send a .desktop file that execute code, see what happens - @emkll has tested
+- [x] Check macro execution default policy in libreoffice - @emkll has tested
 
 #### Packages
-- [ ] Ensure reproducibility of workstation packages: review hashes/diffoscope of Workstation Python packages (client, proxy, log, export), given wheels on pypi mirror.
+- [x] Ensure reproducibility of workstation packages: review hashes/diffoscope of Workstation Python packages (client, proxy, log, export), given wheels on pypi mirror. - done, see: https://github.com/freedomofpress/securedrop-debian-packaging/pull/156
 
 ### RPC Policies
-- [ ] Final audit of Qubes RPC policies
+- [x] Final audit of Qubes RPC policies - done, filed followup https://github.com/freedomofpress/securedrop-workstation/issues/509 but no release-blocking issues found
 #### Hardware/virtualization
-- [ ] Can we check if Hyperthreading is disabled in dom0
+- [ ] Can we check if Hyperthreading is disabled in dom0 - see:  https://github.com/freedomofpress/securedrop-workstation/issues/257#issuecomment-582984346
 
 #### Archive handling
 - [ ] What happens when a zip archive is submitted to the source interface?
+
 #### Logging
 - [ ] Logs are send to sd-log VM
-- [ ] No sensitive information is stored in sd-log
+- [x] No sensitive information is stored in sd-log - @redshiftzero has reviewed, review of resulting logging changes are merged
 ## Client scenarios
 
 ### Scenario: Online mode
@@ -33,10 +44,11 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 > 
 > - server is available and contains source test data
 > - access to sd-gpg keyring has not been previously granted
-> - client data directory is empty
+> - `~/.securedrop_client/data` in `sd-app` is empty, and `~/.securedrop_client/svs.sqlite` does not exist (do not delete the entire `~/.securedrop_client` directory)
 > - the `sd-devices` VM is not running (shut down manually if necessary)
 > - a supported printer is available, but not attached.
 > - all VMs are up-to-date
+> - test instance contains several sources, including some with files & some with HTML characters in messages
 
 #### Login
 
@@ -45,8 +57,8 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 - In login dialog:
   - [ ] show/hide password functionality works
   - [ ] incorrect password cannot log in
+  - [ ] 2FA token reuse cannot log in after password failure
   - [ ] invalid 2FA token cannot log in
-  - [ ] 2FA immediate reuse cannot log in
   - [ ] valid credentials and 2FA can log in
 
 #### Sources
@@ -66,7 +78,7 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 - when the upper right 3-dot button is clicked:
   - [ ] a menu is displayed with a **delete source account** option
   - when **delete source account** is selected:
-    - [ ] the source is deleted from the source list and the converation view is blanked
+    - [ ] the source is deleted from the source list and the conversation view is blanked
     - [ ] the source is deleted from the server and not restored on next sync
     - [ ] source submissions and messages are removed from the client's data directory
 - when a source is starred in source list, and the client is closed and reopened in Online mode:
@@ -78,6 +90,8 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
   - [ ] the reply panel is available for use and there is no message asking the user to sign in
   - [ ] a reply can be added to the conversations
   - [ ] a reply containing HTML is displayed as unformatted text
+  - [ ] a reply with a single string of characters longer than 100 chars is displayed correctly
+  - [ ] a reply with a line longer than 100 chars is displayed correctly
   - [ ] two replies added immediately after each other are ordered correctly
  
 #### Submissions
@@ -150,7 +164,7 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 > - server is available and contains source test data
 > - test data includes at least one previously downloaded submission 
 > - test data includes at least one undownloaded submission
-> - client data directory is empty
+> - `~/.securedrop_client/data` in `sd-app` is empty, and `~/.securedrop_client/svs.sqlite` does not exist (do not delete the entire `~/.securedrop_client` directory)
 > - the `sd-devices` VM is not running (shut down manually if necessary)
 > - a supported printer is available, but not attached.
 
@@ -268,7 +282,7 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
   - [ ] the submission files are deleted from the client data directory
 - when an individual message is deleted in the JI:
   - [ ] the message is no longer listed in the conversation view
-  - [ ] the message files are deleted from the client data directory
+  - [ ] the messages are deleted from the client database
 - when a source is deleted in the JI:
   - [ ] the source is no longer listed in the client after next sync
   - [ ] files associated with the source are no longer present in the  client data directory
