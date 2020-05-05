@@ -19,3 +19,7 @@ In the [login](https://github.com/freedomofpress/securedrop/blob/develop/secured
 ```
 
 Allie showed this one.
+
+## How to test securedrop-workstation debian packages related changes in production without building a new deb file?
+
+Copy over the individual file into the right path under `/opt/venvs/securedrop-packagename/lib/python3.5/site-packages/`. You should do this in the AppVMs, that way when you reboot, you will get the clean VM back. 
