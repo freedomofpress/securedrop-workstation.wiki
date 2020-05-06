@@ -359,7 +359,7 @@ Some of the tests below should be incorporated into main test plan after the rel
 ### SecureDrop Workstation 0.3.0
 
 - [ ] Verify that sys-usb is successfully restarted after updates
-- Apply `sd-send-app-clipboard`, `sd-receive-app-clipboard` and `sd-receive-logs` tag to select VMs (see test plan in [#533](https://github.com/freedomofpress/securedrop-workstation/pull/533) for details:
+- Apply `sd-send-app-clipboard`, `sd-receive-app-clipboard` and `sd-receive-logs` tag to select VMs (see test plan in [#533](https://github.com/freedomofpress/securedrop-workstation/pull/533) for details):
    - [ ] RPC whitelisting works for tagged VMs
    - [ ] RPC policies for `qvm-copy` are in effect where expected
    - [ ] RPC policies for copy & paste are in effect where expected.
