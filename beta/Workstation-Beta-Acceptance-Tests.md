@@ -350,3 +350,33 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
    - [ ] when the submission filename is clicked, a dispVM is started.
    - [ ] after the dispVM starts, the submission is displayed in Image Viewer
    - [ ] when evince is closed, the dispVM shuts down
+
+
+## Release-specific test plans
+
+Some of the tests below should be incorporated into main test plan after the release, while others will not need to be re-tested with each release.
+
+### SecureDrop Workstation 0.3.0
+
+- [ ] Verify that sys-usb is successfully restarted after updates
+- Apply `sd-send-app-clipboard`, `sd-receive-app-clipboard` and `sd-receive-logs` tag to select VMs (see test plan in [#533](https://github.com/freedomofpress/securedrop-workstation/pull/533) for details:
+   - [ ] RPC whitelisting works for tagged VMs
+   - [ ] RPC policies for `qvm-copy` are in effect where expected
+   - [ ] RPC policies for copy & paste are in effect where expected.
+- [ ] Uninstall and check for
+
+   - [ ] Does "Recurse failed: none of the specified sources were found" error still occur? (https://github.com/freedomofpress/securedrop-workstation/issues/527)
+   - [ ] Are custom RPC tags added during testing successfully removed?
+
+### SecureDrop Client 0.2.0
+
+- Verify that Client gracefully handles removal of GPG keyring in `sd-gpg`
+   - [ ] Client attempts to access keyring only on initial sync
+   - [ ] Client displays errors for messages/replies it cannot decrypt
+   - [ ] Client gracefully recovers when keyring is restored, upon client restart
+- [ ] Verify that text in messages and replies can be copied/pasted inside `sd-app`
+- [ ] *When testing with changes in https://github.com/freedomofpress/securedrop-workstation/pull/533* Verify that you can copy messages/replies to and from a whitelisted VM
+- [ ] Verify that right-clicking messages/replies does not bring up a context menu
+- Verify that when the clipboard contains any contents on the login screen, those contents are wiped
+  - [ ] after logging in
+  - [ ] after switching into offline mode
