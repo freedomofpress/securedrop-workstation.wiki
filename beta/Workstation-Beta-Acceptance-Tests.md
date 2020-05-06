@@ -375,7 +375,8 @@ Some of the tests below should be incorporated into main test plan after the rel
    - [ ] Client displays errors for messages/replies it cannot decrypt
    - [ ] Client gracefully recovers when keyring is restored, upon client restart
 - [ ] Verify that text in messages and replies can be copied/pasted inside `sd-app`
-- [ ] *When testing with changes in https://github.com/freedomofpress/securedrop-workstation/pull/533* Verify that you can copy messages/replies to and from a whitelisted VM
+- *When testing with changes in https://github.com/freedomofpress/securedrop-workstation/pull/533* 
+  - [ ] Verify that you can copy messages/replies to and from a whitelisted VM
 - [ ] Verify that right-clicking messages/replies does not bring up a context menu
 - Verify that when the clipboard contains any contents on the login screen, those contents are wiped
   - [ ] after logging in
