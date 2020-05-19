@@ -25,4 +25,4 @@ sudo qubesctl --show-output --skip-dom0 --targets sd-log-buster-template,secured
 # run the GUI updater, if necessary, remove the update status:
 rm ~/.securedrop_launcher/sdw-update-status
 ```
-The updater will apply all updates and including the dom0 provisioning code now pointing to the dev yum repository.
+The updater will apply all updates, with the dom0 yum repository pointing to the dev repository and the apt repository pointing to the test repos.
