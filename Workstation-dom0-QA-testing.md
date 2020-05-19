@@ -8,7 +8,7 @@ Three scenarios are supported through the `environment` key in `config.json`:
 * **dev**: local salt provisioning logic, dev APT server.
 
 ### Clean install testing
-In order to test dom0 changes, we should use the `staging` environment to ensure the `dom0` packages are being provisioned via yum/dnf.
+In order to test latest release candidate and dom0 changes, we should use the `staging` `environment` key and install as per the install docs.
 
 ### Upgrade install testing
 In order to test the upgrade in place scenario, the best way would be to install a workstation using the `production`, and then switching over the configuration to `staging`.
