@@ -1,11 +1,11 @@
-_**The following instructions are for Release QA processes only and should not be used on production hardware or in production contexts.**_
+_**The following instructions are for Release QA processes only and should **not** be used on production hardware or in production contexts.**_
 
 ### Scenario Overview
 
 Three scenarios are supported through the `environment` key in `config.json`:
-* prod: prod RPM server, prod APT server
-* staging: dev RPM server, dev APT server
-* dev: local salt provisioning logic, dev APT server.
+* **prod**: prod RPM server, prod APT server
+* **staging**: dev RPM server, dev APT server
+* **dev**: local salt provisioning logic, dev APT server.
 
 ### Clean install testing
 In order to test dom0 changes, we should use the `staging` environment to ensure the `dom0` packages are being provisioned via yum/dnf.
