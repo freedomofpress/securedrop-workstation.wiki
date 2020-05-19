@@ -20,6 +20,8 @@ All commands to be typed in `dom0`:
 sudo qubesctl --show-output --targets dom0 state.highstate
 # update sys-firewall configuration
 sudo qubesctl --show-output --targets sys-firewall state.highstate
+# update TemplateVMs to use test apt repo(call fpf-apt-test-repo to make minimal changes)
+sudo qubesctl --show-output --skip-dom0 --targets sd-log-buster-template,securedrop-workstation-buster,sd-proxy-buster-template,sd-app-buster-template,sd-devices-buster-template,sd-viewer-buster-template,whonix-gw-15 state.sls fpf-apt-test-repo 
 # run the GUI updater, if necessary, remove the update status:
 rm ~/.securedrop_launcher/sdw-update-status
 ```
