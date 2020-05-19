@@ -358,6 +358,11 @@ Some of the tests below should be incorporated into main test plan after the rel
 
 ### SecureDrop Workstation 0.3.0
 
+[#522](https://github.com/freedomofpress/securedrop-workstation/pull/522)
+- Run the command `tail -f ~/.securedrop_launcher/logs/launcher.logs` in a `dom0` terminal. This will give you a real-time view of log entries added by the updater. 
+- Start the `sd-app-buster-template` VM before running the update
+- Run the preflight updater manually from `dom0` using `/opt/securedrop/launcher/sdw-launcher.py --skip-delta 0` (this ensures that it will run even if no updates are available)
+
 - [ ] Verify that sys-usb is successfully restarted after updates
 - Apply `sd-send-app-clipboard`, `sd-receive-app-clipboard` and `sd-receive-logs` tag to select VMs (see test plan in [#533](https://github.com/freedomofpress/securedrop-workstation/pull/533) for details):
    - [ ] RPC whitelisting works for tagged VMs
