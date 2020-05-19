@@ -4,8 +4,8 @@ _**The following instructions are for Release QA processes only and should not b
 
 Three scenarios are supported through the `environment` key in `config.json`:
 * prod: prod RPM server, prod APT server
-* staging: dev RPM, dev APT server
-* dev: local provisioning logic, dev APT server.
+* staging: dev RPM server, dev APT server
+* dev: local salt provisioning logic, dev APT server.
 
 ### Clean install testing
 In order to test dom0 changes, we should use the `staging` environment to ensure the `dom0` packages are being provisioned via yum/dnf.
@@ -25,4 +25,4 @@ sudo qubesctl --show-output --skip-dom0 --targets sd-log-buster-template,secured
 # run the GUI updater, if necessary, remove the update status:
 rm ~/.securedrop_launcher/sdw-update-status
 ```
-The updater will apply all updates, with the dom0 yum repository pointing to the dev repository and the apt repository pointing to the test repos.
+The next time the preflight updater is run, it will apply all updates, in dom0 and TemplateVMs, using apt-test.freedom.press and yum-test.securedrop.org.
