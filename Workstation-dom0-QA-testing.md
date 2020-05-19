@@ -1,0 +1,26 @@
+_**The following instructions are for Release QA processes only and should not be used on production hardware or in production contexts.**_
+
+### Scenario Overview
+
+Three scenarios are supported through the `environment` key in `config.json`:
+* prod: prod RPM server, prod APT server
+* staging: dev RPM, dev APT server
+* dev: local provisioning logic, dev APT server.
+
+### Clean install testing
+In order to test dom0 changes, we should use the `staging` environment to ensure the `dom0` packages are being provisioned via yum/dnf.
+
+### Upgrade install testing
+In order to test the upgrade in place scenario, the best way would be to install a workstation using the `production`, and then switching over the configuration to `staging`.
+
+All commands to be typed in `dom0`:
+```
+# edit config.json and change `environment` key from `prod` to `staging`
+# update dom0 configuration (RPM sources)
+sudo qubesctl --show-output --targets dom0 state.highstate
+# update sys-firewall configuration
+sudo qubesctl --show-output --targets sys-firewall state.highstate
+# run the GUI updater, if necessary, remove the update status:
+rm ~/.securedrop_launcher/sdw-update-status
+```
+The updater will apply all updates and including the dom0 provisioning code now pointing to the dev yum repository.
