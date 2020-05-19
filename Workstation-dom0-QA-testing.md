@@ -1,4 +1,4 @@
-_**The following instructions are for Release QA processes only and should **not** be used on production hardware or in production contexts.**_
+_**The following instructions are for Release QA processes only and should not be used on production hardware or in production contexts.**_
 
 ### Scenario Overview
 
