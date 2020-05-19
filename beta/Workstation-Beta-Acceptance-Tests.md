@@ -357,14 +357,23 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 Some of the tests below should be incorporated into main test plan after the release, while others will not need to be re-tested with each release.
 
 ### SecureDrop Workstation 0.3.0
+#### Scenario: Fresh install
 
-[#522](https://github.com/freedomofpress/securedrop-workstation/pull/522)
+Fixes for **[#527](https://github.com/freedomofpress/securedrop-workstation/pull/522)** (merged in **[#530](https://github.com/freedomofpress/securedrop-workstation/pull/530)**) and **[#514](https://github.com/freedomofpress/securedrop-workstation/issues/514)** (merged in **[#535](https://github.com/freedomofpress/securedrop-workstation/pull/535))**
+- [ ] During a fresh install of 0.3.0, observe that you do not see the error "Recurse failed: none of the specified sources were found".
+- [ ] During a fresh install of 0.3.0, observe that you do not see errors like "Temporary failure resolving 'apt-test.freedom.press'" that cause the installation to fail
+
+#### Scenario: Running preflight updater
+
+**[#522](https://github.com/freedomofpress/securedrop-workstation/pull/522)**
 - Run the command `tail -f ~/.securedrop_launcher/logs/launcher.logs` in a `dom0` terminal. This will give you a real-time view of log entries added by the updater. 
 - Start the `sd-app-buster-template` VM before running the update
 - Run the preflight updater manually from `dom0` using `/opt/securedrop/launcher/sdw-launcher.py --skip-delta 0` (this ensures that it will run even if no updates are available)
-
 - [ ] Verify that sys-usb is successfully restarted after updates
-- Apply `sd-send-app-clipboard`, `sd-receive-app-clipboard` and `sd-receive-logs` tag to select VMs (see test plan in [#533](https://github.com/freedomofpress/securedrop-workstation/pull/533) for details):
+
+### Scenario: Post-install configuration
+- Apply `sd-send-app-clipboard`, `sd-receive-app-clipboard` and `sd-receive-logs` tag to select VMs (see test 
+plan in [#533](https://github.com/freedomofpress/securedrop-workstation/pull/533) for details):
    - [ ] RPC whitelisting works for tagged VMs
    - [ ] RPC policies for `qvm-copy` are in effect where expected
    - [ ] RPC policies for copy & paste are in effect where expected.
