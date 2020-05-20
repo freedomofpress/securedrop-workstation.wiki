@@ -4,7 +4,7 @@ When reporting the results of ad-hoc tests against SecureDrop Workstation, pleas
 - Environment type: _one of: [Qubes dev/staging/prod, non-Qubes]_
 - Client version: _either installed version on `sd-app` or git branch/tag/commit used to build client_
 - Workstation version: _either installed version on `dom0` or git branch/tag/commit used to build workstation_
-- Server version: SecureDrop core version or  git branch/tag/commit
+- Server version: _either SecureDrop core version or  git branch/tag/commit_
 
 ## Test purpose:
 _What were you trying to test?_
