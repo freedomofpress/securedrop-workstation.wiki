@@ -15,5 +15,5 @@ _How did you set up and perform your tests?_
 ## Test results:
 _What was the outcome?_
 
-# Comments:
+## Comments:
 _Anything else to add?_
