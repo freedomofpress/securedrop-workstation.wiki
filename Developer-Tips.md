@@ -24,9 +24,9 @@ Allie showed this one.
 
 Copy over the individual file into the right path under `/opt/venvs/securedrop-packagename/lib/python3.5/site-packages/`. You should do this in the AppVMs, that way when you reboot, you will get the clean VM back. 
 
-### How to use Tor Browser with the Journalist Interface?
+### How to connect to the Journalist Interface in Qubes?
 
-In `dom0`, create a VM with Tor Browser that uses `sd-whonix` as its NetVM, e.g.: 
+If you already have SecureDrop Workstation installed, this is easy. In `dom0`, create a VM with Tor Browser that uses `sd-whonix` as its NetVM, e.g.: 
 
 ```bash
 $ qvm-create sd-journalist --template whonix-ws-15 --label orange --property netvm=sd-whonix
