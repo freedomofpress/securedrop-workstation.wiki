@@ -237,8 +237,7 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 
 > **Note:** this scenario requires access to the *Journalist Interface* (JI) via 
 > Tor Browser. If the scenario is being tested on Qubes, the JI address can be found
-> in `sd-whonix` in `/usr/local/etc/torrc.d/50_user.conf`. The `sd-proxy` VM includes
-> Tor Browser, and can be used to access the JI without config changes.
+> in `sd-whonix` in `/usr/local/etc/torrc.d/50_user.conf`. See https://github.com/freedomofpress/securedrop-workstation/wiki/Developer-Tips#how-to-connect-to-the-journalist-interface-in-qubes for instructions on how to connect to the JI in a VM.
 
 > **Prerequisites:**
 > 
