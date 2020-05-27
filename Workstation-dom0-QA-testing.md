@@ -15,7 +15,7 @@ In order to test the upgrade in place scenario, the best way would be to install
 
 All commands to be typed in `dom0`:
 ```
-# edit config.json and change `environment` key from `prod` to `staging`
+# edit /srv/salt/sd/config.json and change `environment` key from `prod` to `staging`
 # update dom0 configuration (RPM sources)
 sudo qubesctl --show-output --targets dom0 state.highstate
 # update sys-firewall configuration
