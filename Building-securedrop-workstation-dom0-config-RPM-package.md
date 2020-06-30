@@ -26,4 +26,14 @@ git tag -a --sign -m "SecureDrop Workstation 1.2.3-rc1"
 git push origin 1.2.3-rc1
 ```
 
-Then merge the PR. You're ready to proceed with the build. 
+Then merge the PR. You're ready to proceed with the build. Make a fresh clone of the repository. Ideally this will be in a DispVM, but in a tmp directory on your machine is also fine. The entire terminal session should be captured as a build log. 
+
+```
+git clone https://github.com/freedomofpress/securedrop-workstation
+cd securedrop-workstation
+git tag -v 1.2.3-rc1
+git checkout 1.2.3-rc1
+make dom0-rpm
+```
+
+Commit the build logs to https://github.com/freedomofpress/build-logs, and submit the RPM to https://github.com/freedomofpress/securedrop-workstation-dev-rpm-packages-lfs/ 
