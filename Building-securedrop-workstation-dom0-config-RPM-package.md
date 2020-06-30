@@ -36,4 +36,4 @@ git checkout 1.2.3-rc1
 make dom0-rpm
 ```
 
-Commit the build logs to https://github.com/freedomofpress/build-logs (it's OK to push directly to the primary branch on that repo; if you don't have access, submit a PR). Then we need to sign the RPM with the _test_ key (i.e. 4ED79CC3362D7D12837046024A3BE4A92211B03C) https://github.com/freedomofpress/securedrop-workstation#rpm-packages and submit the result to https://github.com/freedomofpress/securedrop-workstation-dev-rpm-packages-lfs/ 
+Commit the build logs to https://github.com/freedomofpress/build-logs (it's OK to push directly to the primary branch on that repo; if you don't have access, submit a PR). Then we need to sign the RPM with the _test_ key, i.e. 4ED79CC3362D7D12837046024A3BE4A92211B03C, [as documented in the README](https://github.com/freedomofpress/securedrop-workstation#rpm-packages). Submit the result to https://github.com/freedomofpress/securedrop-workstation-dev-rpm-packages-lfs/ 
