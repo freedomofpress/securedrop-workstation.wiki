@@ -8,9 +8,9 @@ These are pretty generic "something went wrong" logs, but a good place to start.
 
 ## Where are the SDW Updater disposable VM logs?
 
-These are logs from the disposable VMs used during a run of the SDW Updater. While the updater is running you can view
+These are logs from the disposable VMs used during a run of the SDW Updater. While the updater is running you can view the salt logs here:
 
-**dom0**: `/var/log/qubes/...`
+**dom0**: `/var/log/qubes/mgmt-*`
 
 ## Errors
 
