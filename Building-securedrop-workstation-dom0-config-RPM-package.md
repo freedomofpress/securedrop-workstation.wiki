@@ -37,3 +37,19 @@ make dom0-rpm
 ```
 
 Commit the build logs to https://github.com/freedomofpress/build-logs (it's OK to push directly to the primary branch on that repo; if you don't have access, submit a PR). Then we need to sign the RPM with the _test_ key, i.e. 4ED79CC3362D7D12837046024A3BE4A92211B03C, [as documented in the README](https://github.com/freedomofpress/securedrop-workstation#rpm-packages). Submit the result to https://github.com/freedomofpress/securedrop-workstation-dev-rpm-packages-lfs/ 
+
+## Preparing a stable version
+After an rc has been reviewed, we'll post a final version. 
+
+```
+# Create a new branch for the changes, for version 1.2.3
+git checkout -b dom0-config-1.2.3
+# Run the version-bump script:
+./update_version.sh 1.2.3
+# Manually edit the changelog, adding proper date,
+# along with a list of changes included in the release.
+# Make sure to *remove* any rc versions from the history!
+vim ./rpm-build/SPECS/securedrop-workstation-dom0-config.spec 
+```
+
+Then open a PR and ask a team member to review. Once approved, a key-holder will push a prod-signed tag, unblocking a build. 
