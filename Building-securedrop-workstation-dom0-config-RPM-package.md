@@ -52,4 +52,15 @@ git checkout -b dom0-config-1.2.3
 vim ./rpm-build/SPECS/securedrop-workstation-dom0-config.spec 
 ```
 
-Then open a PR and ask a team member to review. Once approved, a key-holder will push a prod-signed tag, unblocking a build. 
+Then open a PR and ask a team member to review. Once approved, a key-holder will push a prod-signed tag, unblocking a build. As above, we'll build in a DispVM:
+
+```
+git clone https://github.com/freedomofpress/securedrop-workstation
+cd securedrop-workstation
+git tag -v 1.2.3
+git checkout 1.2.3
+make dom0-rpm
+```
+
+Commit the build logs to https://github.com/freedomofpress/build-logs (it's OK to push directly to the primary branch on that repo; if you don't have access, submit a PR). Then we need to sign the RPM with the _prod_ key, i.e. 22245C81E3BAEB4138B36061310F561200F4AD77, [as documented in the README](https://github.com/freedomofpress/securedrop-workstation#rpm-packages). Submit the result to https://github.com/freedomofpress/securedrop-workstation-prod-rpm-packages-lfs/ 
+```
