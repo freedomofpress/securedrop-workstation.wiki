@@ -52,7 +52,27 @@ git checkout -b dom0-config-1.2.3
 vim ./rpm-build/SPECS/securedrop-workstation-dom0-config.spec 
 ```
 
-Then open a PR and ask a team member to review. Once approved, a key-holder will push a prod-signed tag, unblocking a build. As above, we'll build in a DispVM:
+Then open a PR and ask a team member to review. Once approved, a key-holder will push a prod-signed tag, unblocking a build:
+
+
+```
+git cat-file tag 1.2.3 > 1.2.3.tag
+# Export elsewhere for signing ceremony
+qvm-copy 1.2.3.tag
+# In secure environment, verify checksums, then generate detached signature
+gpg --armor --detach-sign 1.2.3.tag
+# Concatenate tag & sig
+cat 1.2.3.tag.asc >> 1.2.3.tag
+# Copy new tag file with signature appended back to dev vm
+# Delete old (unsigned) tag
+git tag -d 1.2.3
+git mktag < 1.2.3.tag > .git/refs/tags/1.2.3
+# Verify tag
+git tag -v 1.2.3
+git push origin 1.2.3
+``` 
+
+As above, we'll build in a DispVM:
 
 ```
 git clone https://github.com/freedomofpress/securedrop-workstation
