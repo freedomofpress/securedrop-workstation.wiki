@@ -113,7 +113,7 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 - For a JPEG submission:
    - [ ] when the submission filename is clicked, a dispVM is started.
    - [ ] after the dispVM starts, the submission is displayed in Image Viewer
-   - [ ] when evince is closed, the dispVM shuts down
+   - [ ] when Image Viewer is closed, the dispVM shuts down
   
 ##### Export
 
