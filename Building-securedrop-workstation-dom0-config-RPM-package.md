@@ -21,7 +21,7 @@ Once that's done, commit your changes and open a PR. Wait for a team member to a
 # Make sure you're on the same feature branch as the PR
 git checkout dom0-config-1.2.3-rc1
 # Create an annotated tag, signed with your personal key
-git tag -a --sign -m "SecureDrop Workstation 1.2.3-rc1"
+git tag -a --sign -m "SecureDrop Workstation 1.2.3-rc1" 1.2.3-rc1
 # Push tag to remote
 git push origin 1.2.3-rc1
 ```
