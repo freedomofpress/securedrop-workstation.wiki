@@ -88,7 +88,9 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 
 - when a source is selected in the source list:
   - [ ] the reply panel is available for use and there is no message asking the user to sign in
-  - [ ] a reply can be added to the conversations
+  - [ ] a reply can be added to the conversation
+  - [ ] a pending reply can be added to the conversation (`wget https://gist.githubusercontent.com/creviera/7f19a7d10334359f40dbdbb2354cd13a/raw/a2ef94913a155aa4019b753cf916f844c9cffa3a/pending-reply && git apply pending-reply` then send a reply)
+  - [ ] a failed reply can be added to the conversation (`wget https://gist.githubusercontent.com/creviera/5ba70d50c12b6a6df6f98ed40ad09645/raw/5caef3339ceab1fc997ccb6b9e337bc8828ef12f/failed-reply && git apply failed-reply` then send a reply)
   - [ ] a reply containing HTML is displayed as unformatted text
   - [ ] a reply with a single string of characters longer than 100 chars is displayed correctly
   - [ ] a reply with a line longer than 100 chars is displayed correctly
