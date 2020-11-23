@@ -57,7 +57,7 @@ Then open a PR and ask a team member to review. Once approved, a key-holder will
 
 ```
 # Create new tag
-git tag -a -m "SecureDrop Workstation 1.2.3"
+git tag -a -m "SecureDrop Workstation 1.2.3" 1.2.3
 # Prepare tag for export
 git cat-file tag 1.2.3 > 1.2.3.tag
 # Export elsewhere for signing ceremony
