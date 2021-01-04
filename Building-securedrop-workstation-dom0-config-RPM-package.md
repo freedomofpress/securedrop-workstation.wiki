@@ -1,5 +1,5 @@
 # Overview
-The `securedrop-workstation-dom0-config` package is an RPM containing the VM provisioning logic required to run SecureDrop Workstation. It's meant to be installed in Qubes dom0. Use `make dom0-rpm` in this repository to build a current version of it for development purposes. Release procedures for release candidate (rc) and production versions are documented below.
+The `securedrop-workstation-dom0-config` package is an RPM containing the VM provisioning logic required to run SecureDrop Workstation. It's meant to be installed in Qubes dom0. Use `make dom0-rpm` (or `make dom0-rpm-f<fedora_version_number>`, see https://raw.githubusercontent.com/freedomofpress/securedrop-workstation/HEAD/Makefile for available versions) in this repository to build a current version of it for development purposes. Release procedures for release candidate (rc) and production versions are documented below.
 
 ## Preparing an rc version
 Prior to preparing a prod package, we'll make an rc version that's suitable for QA by the development team. To create an rc version:
