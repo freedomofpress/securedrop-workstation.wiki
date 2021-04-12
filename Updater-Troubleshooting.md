@@ -10,6 +10,9 @@ These are the logs from the disposable VMs that are used for Salt provisioning d
 
 In dom0, check: `/var/log/qubes/mgmt-*`
 
+In addition, if the `dom0` file manager `thunar` has been initialized, you may be able to find logs in `journalctl`. To follow the logs while an update is running, type: `journalctl -f | grep FileManager`
+
+
 # When was the Updater last updated?
 
 In dom0, check: `~/.securedrop_launcher/sdw-last-updated`
