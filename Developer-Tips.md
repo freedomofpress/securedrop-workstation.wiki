@@ -1,5 +1,10 @@
 This page contains various tips used by the `securedrop-workstation` developers. Please add yours below.
 
+## Check securedrop-workstation version
+```
+dnf info securedrop-workstation-dom0-config
+```
+
 ## Run the highstate for one VM
 
 ```
