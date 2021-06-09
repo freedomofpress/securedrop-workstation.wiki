@@ -2,6 +2,13 @@
 
 This page contains various tips used by the `securedrop-workstation` developers. Please add yours below.
 
+### Run the highstate for one VM
+
+```
+sudo qubesctl --show-output --skip-dom0 --targets VM_NAME state.highstate
+```
+
+To learn more, see https://github.com/freedomofpress/securedrop-workstation/blob/main/scripts/provision-all#L16.
 
 ### How to make login with any password+totp value in securedrop-client with a `make dev` container in `securedrop`
 
