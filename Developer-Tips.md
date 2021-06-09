@@ -1,8 +1,6 @@
-## About the tips
-
 This page contains various tips used by the `securedrop-workstation` developers. Please add yours below.
 
-### Run the highstate for one VM
+# Run the highstate for one VM
 
 ```
 sudo qubesctl --show-output --skip-dom0 --targets VM_NAME state.highstate
@@ -10,7 +8,7 @@ sudo qubesctl --show-output --skip-dom0 --targets VM_NAME state.highstate
 
 To learn more, see https://github.com/freedomofpress/securedrop-workstation/blob/main/scripts/provision-all#L16.
 
-### How to make login with any password+totp value in securedrop-client with a `make dev` container in `securedrop`
+# Log into `securedrop-client` with any password+totp value
 
 In the [login](https://github.com/freedomofpress/securedrop/blob/develop/securedrop/models.py#L661) method at the `Journalist` class in `models.py`, you can add `return user` as soon as you get the user object (instead of checking password/totp). This will allow the client to login with any 14+ password and 1 char totp.
 
@@ -25,13 +23,11 @@ In the [login](https://github.com/freedomofpress/securedrop/blob/develop/secured
 
 ```
 
-Allie showed this one.
+# Make temporary edits to an AppVM (without rebuilding and reinstalling a new deb)
 
-### How to test securedrop-workstation debian packages related changes in production without building a new deb file?
+Copy individual files to `/opt/venvs/securedrop-packagename/lib/python3.5/site-packages/` in the AppVM. When you reboot, you will get the clean VM back. 
 
-Copy over the individual file into the right path under `/opt/venvs/securedrop-packagename/lib/python3.5/site-packages/`. You should do this in the AppVMs, that way when you reboot, you will get the clean VM back. 
-
-### How to connect to the Journalist Interface in Qubes?
+# Connect to the Journalist Interface in Qubes
 
 If you already have SecureDrop Workstation installed, this is easy. In `dom0`, create a VM with Tor Browser that uses `sd-whonix` as its NetVM, e.g.: 
 
