@@ -1,5 +1,3 @@
-# Trash, Deletion, and Spam
-
 Here is a collection of brainstorming notes that came out of our product meeting on May 27, 2021.
 
 ---
