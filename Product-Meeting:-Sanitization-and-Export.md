@@ -1,5 +1,3 @@
-# Sanitization and Export
-
 Here are some brainstorming notes from our product meeting on June 10, 2021.
 
 ---
