@@ -1,4 +1,4 @@
-Here is a collection of brainstorming notes that came out of our product meeting on May 27, 2021.
+Here are some brainstorming notes from our product meeting on May 27, 2021.
 
 ---
 
