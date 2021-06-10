@@ -14,9 +14,10 @@ This page contains various tips used by the `securedrop-workstation` developers.
 
 ## Switch between dev, staging, and prod
 
-Set `enviornment` to `dev`, `staging`, or `prod` in both config files: 
-* `/usr/share/securedrop-workstation-dom0-config/config.json`
-* `/srv/salt/sd/config.json` (as root)
+1. Set `enviornment` to `dev`, `staging`, or `prod` and update server info in both config files: 
+   * `/usr/share/securedrop-workstation-dom0-config/config.json`
+   * `/srv/salt/sd/config.json` (as root)
+2. Run updater manually: `/opt/securedrop/launcher/sdw-launcher.py --skip-delta 0`
 
 ## Check securedrop-workstation version
 ```
