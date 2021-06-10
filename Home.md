@@ -2,7 +2,8 @@ Welcome to the securedrop-workstation wiki!
 
 ## Product meetings
 * [2021-05-27: Trash, Deletion, and Spam](https://github.com/freedomofpress/securedrop-workstation/wiki/Product-Meeting:-Trash,-Deletion,-and-Spam)
-* [2021-06-10: Sanitization and Export](https://github.com/freedomofpress/securedrop-workstation/wiki/Product-Meeting:-Sanitization -and-Export)
+* [2021-06-10: Sanitization and Export](https://github.com/freedomofpress/securedrop-workstation/wiki/Product-Meeting:-Sanitization-and-Export)
+
 
 ## Notes
 * [Developer tips and tricks](https://github.com/freedomofpress/securedrop-workstation/wiki/Developer-Tips)
