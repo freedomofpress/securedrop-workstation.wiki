@@ -1,6 +1,6 @@
 This page contains various tips used by the `securedrop-workstation` developers. Please add yours below.
 
-## Install SDW
+## Install `securedrop-workstation`
 
 1. (skip if you don't need to run a clean install) In dom0: `sdw-admin --uninstall` to remove the `qubes-template-securedrop-workstation-buster` RPM
 2. In your dev VM (default name `sd-dev`): checkout the latest `main` or tag of the version you want to install
