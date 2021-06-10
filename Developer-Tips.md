@@ -5,13 +5,55 @@ This page contains various tips used by the `securedrop-workstation` developers.
 dnf info securedrop-workstation-dom0-config
 ```
 
-## Run the highstate for one VM
+## Check VM disk space
+
+Run the following command in dom0:
+
+```
+qvm-volume info VM_NAME:root
+```
+
+## Increase VM disk space
+
+```
+qvm-volume resize VM_NAME:root SIZE
+```
+
+For example: `qvm-volume resize sd-large-buster-template:root 15G`
+
+## Run the updater manually
+
+```
+/opt/securedrop/launcher/sdw-launcher.py --skip-delta 0
+```
+
+## Run a highstate update for one VM
 
 ```
 sudo qubesctl --show-output --skip-dom0 --targets VM_NAME state.highstate
 ```
 
 To learn more, see https://github.com/freedomofpress/securedrop-workstation/blob/main/scripts/provision-all#L16.
+
+## Switch between dev, staging, and prod
+
+Set `enviornment` to `dev`, `staging`, or `prod` in both config files: 
+* `/usr/share/securedrop-workstation-dom0-config/config.json`
+* `/srv/salt/sd/config.json` (as root)
+
+## Install SDW
+
+```
+1. (skip if you don't need to run a clean install) In dom0: `sdw-admin --uninstall` to remove the `qubes-template-securedrop-workstation-buster` RPM
+2. In your dev VM (default name `sd-dev`): checkout the latest `main` or tag of the version you want to install
+3. (skip if you already have a `securedrop-worksation` directory in dom0 from a previous install) In dom0: `qvm-run --pass-io dev-workstation "tar -c -C /home/user securedrop-workstation" | tar xvf -`
+( Rest of the steps are in dom0)
+4. `cd securedrop-workstation`
+5. To make sure you are using the RPM built in the next step, first delete any existing rpm with the same name in `rpm-build/RPMS/noarch/`
+6. `make clone` (this will run `make dom0-rpm` on your dev VM and copy it cover into the `rpm-build/RPMS/noarch/` directory
+7. `sudo dnf install rpm-build/RPMS/noarch/securedrop-workstation-dom0-config-<version>.fc25.noarch.rpm`
+8. `sdw-admin --apply`
+```
 
 ## Log into `securedrop-client` with any password+totp value
 
