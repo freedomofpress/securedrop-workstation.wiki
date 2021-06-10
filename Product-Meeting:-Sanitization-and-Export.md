@@ -1,4 +1,4 @@
-Here are some brainstorming notes from our product meeting on June 10, 2021.
+Here are some brainstorming notes from our product meeting on June 10, 2021. See https://docs.google.com/document/d/1UNDnGpbfrm-iLAH85hEGIfo87bd6AI6ny8lQd8za4Eo/ for more ideas and questions around this topic.
 
 ---
 
