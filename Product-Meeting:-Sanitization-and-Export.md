@@ -23,3 +23,4 @@ Here are some brainstorming notes from our product meeting on June 10, 2021. See
 * exiftools? (for analysis)
 * FFMPG? (for recoding/resaving of video)
 * whatever is in Tails already for media stuff (i.e. burning to DVD-R)
+* see https://docs.google.com/document/d/1UNDnGpbfrm-iLAH85hEGIfo87bd6AI6ny8lQd8za4Eo/
