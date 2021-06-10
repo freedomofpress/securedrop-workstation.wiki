@@ -10,14 +10,14 @@ This page contains various tips used by the `securedrop-workstation` developers.
 5. To make sure you are using the RPM built in the next step, first delete any existing rpm with the same name in `rpm-build/RPMS/noarch/`
 6. `make clone` (this will run `make dom0-rpm` on your dev VM and copy it cover into the `rpm-build/RPMS/noarch/` directory
 7. `sudo dnf install rpm-build/RPMS/noarch/securedrop-workstation-dom0-config-<version>.fc25.noarch.rpm`
-8. `sdw-admin --apply`
+8. Provision all VMs: `sdw-admin --apply`
 
 ## Switch between dev, staging, and prod
 
 1. Set `enviornment` to `dev`, `staging`, or `prod` and update server info in both config files: 
    * `/usr/share/securedrop-workstation-dom0-config/config.json`
    * `/srv/salt/sd/config.json` (as root)
-2. Run updater manually: `/opt/securedrop/launcher/sdw-launcher.py --skip-delta 0`
+2. Update all VMs: `sdw-admin --apply`
 
 ## Check securedrop-workstation version
 ```
@@ -45,6 +45,8 @@ For example: `qvm-volume resize sd-large-buster-template:root 15G`
 ```
 /opt/securedrop/launcher/sdw-launcher.py --skip-delta 0
 ```
+
+Note: The updater does not update all VMs. To run a full migration, run `sdw-admin --apply`
 
 ## Run a highstate update for one VM
 
