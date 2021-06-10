@@ -4,7 +4,7 @@ This page contains various tips used by the `securedrop-workstation` developers.
 
 1. (skip if you don't need to run a clean install) In dom0: `sdw-admin --uninstall` to remove the `qubes-template-securedrop-workstation-buster` RPM
 2. In your dev VM (default name `sd-dev`): checkout the latest `main` or tag of the version you want to install
-3. (skip if you already have a `securedrop-worksation` directory in dom0 from a previous install) In dom0: `qvm-run --pass-io dev-workstation "tar -c -C /home/user securedrop-workstation" | tar xvf -`
+3. (skip if you already have a `securedrop-worksation` directory in dom0 from a previous install) In dom0: `qvm-run --pass-io sd-dev "tar -c -C /home/user securedrop-workstation" | tar xvf -` (assuming default `sd-dev` name and repo exists in `/home/user`)
 ( Rest of the steps are in dom0)
 4. `cd securedrop-workstation`
 5. To make sure you are using the RPM built in the next step, first delete any existing rpm with the same name in `rpm-build/RPMS/noarch/`
