@@ -6,7 +6,7 @@ Welcome to the securedrop-workstation wiki!
 
 
 ## Notes
-* [Developer tips and tricks](https://github.com/freedomofpress/securedrop-workstation/wiki/Developer-Tips)
+* [Developer tips and tricks](https://github.com/freedomofpress/securedrop-workstation/wiki/Developer-Tips-&-Tricks)
 * [dom0 RPM updates](https://github.com/freedomofpress/securedrop-workstation/wiki/dom0-RPM-updates)
 * [Building the dom0 config RPM](https://github.com/freedomofpress/securedrop-workstation/wiki/Building-securedrop-workstation-dom0-config-RPM-package)
 * [Troubleshooting the updater](https://github.com/freedomofpress/securedrop-workstation/wiki/Updater-Troubleshooting)
