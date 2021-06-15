@@ -40,6 +40,10 @@ qvm-volume resize VM_NAME:root SIZE
 
 For example: `qvm-volume resize sd-large-buster-template:root 15G`
 
+## Free up space in a VM
+
+Open a terminal in the VM you want to free up space in and run `sudo apt autoremove` and `sudo apt clean`, then restart.
+
 ## Run the updater manually
 
 ```
