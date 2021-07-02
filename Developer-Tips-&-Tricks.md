@@ -24,6 +24,12 @@ This page contains various tips used by the `securedrop-workstation` developers.
 dnf info securedrop-workstation-dom0-config
 ```
 
+## Check system info
+
+```
+xl info
+```
+
 ## Check VM disk space
 
 Run the following command in dom0:
