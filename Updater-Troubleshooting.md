@@ -4,6 +4,8 @@ These are pretty generic "something went wrong" logs, but a good place to start 
 
 In dom0, check: `~/.securedrop_launcher/logs/launcher.log.<timestamp>`
 
+Also, check: `~/.securedrop_launcher/logs/launcher-detailed.log.<timestamp>`
+
 # Where are the Salt provisioning logs?
 
 These are the logs from the disposable VMs that are used for Salt provisioning during a run of the SDW Updater.
