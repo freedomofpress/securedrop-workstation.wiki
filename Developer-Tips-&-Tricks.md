@@ -94,3 +94,10 @@ $ qvm-create sd-journalist --template whonix-ws-15 --label orange --property net
 ```
 
 The use of `sd-whonix` ensures that the VM has access to the authentication token for the Journalist Interface hidden service. **Note:** You must temporarily change the NetVM, e.g., to `sys-whonix`, before uninstalling SecureDrop Workstation or running `make clean`; otherwise, the destruction of the `sd-whonix` VM will fail due to it being in use.
+
+## Testing of client changes in `sd-app`
+
+Development machines only: To quickly test or preview changes to the client repo (for example, to review PRs), you may wish to make a few modifications to the `sd-app` VM. Those include:
+- (in `dom0`) editing the `/etc/qubes-rpc/policy/qubes.ClipboardPaste` RPC policy to allow copy/paste in and out of the sd-app VM (optional, useful for development)
+- installing `git` and `python3-vev` in the `sd-small-buster-template` (so you can use them persistently in `sd-app`), then adding a NetVM (e.g. sys-firewall) to `sd-app` and cloning the client repo (useful for reviewing PRs or applying diffs [that facilitate QA](https://github.com/freedomofpress/securedrop-client/wiki/QA#basic-client-testing)). See [Step 8 of the Staging setup instructions](https://github.com/freedomofpress/securedrop-client#staging-environment)
+  
