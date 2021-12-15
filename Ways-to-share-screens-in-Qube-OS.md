@@ -1,6 +1,3 @@
-Ways to share screens in Qube OS
-================================
-
 _This is not an exhaustive list!_
 
 Overview
