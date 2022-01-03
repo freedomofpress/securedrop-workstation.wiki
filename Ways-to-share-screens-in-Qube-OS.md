@@ -53,3 +53,8 @@ I've only skimmed through these, but they may be of interest:
 
 - https://forum.qubes-os.org/t/video-conferences-in-qubes/2029
 - https://forum.qubes-os.org/t/share-screen-of-qube-with-another-qube/3583
+
+But I just want to pair
+-----------------------
+
+If you're only interested in sharing a single window from Qubes, such as for the [SecureDrop Client](https://github.com/freedomofpress/securedrop-client), then you don't need to use OBS Studio. Just make sure to run the videochat software (e.g. Google Meet, Jitsi Meet) in the same AppVM as the Client is running in—then you'll be able to share a window. 
