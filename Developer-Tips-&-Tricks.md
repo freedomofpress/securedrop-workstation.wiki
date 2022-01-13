@@ -101,3 +101,19 @@ Development machines only: To quickly test or preview changes to the client repo
 - (in `dom0`) editing the `/etc/qubes-rpc/policy/qubes.ClipboardPaste` RPC policy to allow copy/paste in and out of the sd-app VM (optional, useful for development)
 - installing `git` and `python3-vev` in the `sd-small-buster-template` (so you can use them persistently in `sd-app`), then adding a NetVM (e.g. sys-firewall) to `sd-app` and cloning the client repo (useful for reviewing PRs or applying diffs [that facilitate QA](https://github.com/freedomofpress/securedrop-client/wiki/QA#basic-client-testing)). See [Step 8 of the Staging setup instructions](https://github.com/freedomofpress/securedrop-client#staging-environment)
   
+
+## Qubes Salt cheatsheet
+
+```
+# list all grains (vars/facts) for a given target 
+# this is the equivalent of calling .keys() on a python dict: you only get the names
+qubesctl --target dom0 grains.ls
+
+# display values for all grains
+# this is the equivalent of calling .iter() on a python dict: you get keys and values
+qubesctl --target dom0 grains.items
+
+# look up a single grain 
+# this is the equivalent of calling .get() on a python dict: you get an answer, or nothing, but no error
+qubesctl --target dom0 grains.item osrelease
+```
