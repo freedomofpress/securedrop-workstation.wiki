@@ -112,7 +112,7 @@ You can add `-f` to the `journalctl` command and re-run the failing action to mo
 ## Qubes Salt cheatsheet
 
 ```
-# list all grains (vars/facts) for a given target 
+# list all grains (facts) for a given target 
 # this is the equivalent of calling .keys() on a python dict: you only get the names
 qubesctl --target dom0 grains.ls
 
@@ -123,4 +123,7 @@ qubesctl --target dom0 grains.items
 # look up a single grain 
 # this is the equivalent of calling .get() on a python dict: you get an answer, or nothing, but no error
 qubesctl --target dom0 grains.item osrelease
+
+# look up pillars (vars) for a given target
+qubesctl --target dom0 pillar.ls
 ```
