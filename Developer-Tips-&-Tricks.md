@@ -55,6 +55,11 @@ Open a terminal in the VM you want to free up space in and run `sudo apt autorem
 ```
 /opt/securedrop/launcher/sdw-launcher.py --skip-delta 0
 ```
+The updater checks for network connectivity before attempting to update. If you want to run the updater regardless of network conditions (for example, outside of dom0) you may use the `--skip-netcheck` flag:
+
+```
+/opt/securedrop/launcher/sdw-launcher.py --skip-netcheck
+```
 
 Note: The updater does not update all VMs. To run a full migration, run `sdw-admin --apply`
 
