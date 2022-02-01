@@ -3,8 +3,11 @@
 These are pretty generic "something went wrong" logs, but a good place to start because they will tell you which VM(s) being provisioned saw an error. Once you know which VM saw an error, you can [look at the Salt provisioning logs](#where-are-the-salt-provisioning-logs) to learn more.
 
 In dom0, check:
+
 `journalctl -f`
+
 `tail -f ~/.securedrop_launcher/logs/launcher.log`
+
 `tail -f ~/.securedrop_launcher/logs/launcher-detail.log`
 
 # Where are the Salt provisioning logs?
