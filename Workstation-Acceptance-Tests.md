@@ -22,12 +22,12 @@ Some of these may be a bit time-consuming, so we typically have a subset of devs
 - [ ] Logs are send to sd-log VM
 - [ ] No warnings are displayed about logging denials (e.g. `sd-log` to `sd-log`; see https://github.com/freedomofpress/securedrop-workstation/issues/755)
 
-## Client scenarios
-N.B. there's a more authoritative doc at: https://github.com/freedomofpress/securedrop-client/wiki/QA. We should look into merging the two.
-
-## GUI updater
+### GUI updater
 - [ ] Reboot the workstation after installing SDW. Confirm that the prelaunch updater window appears automatically after logging, prompting for an update.
 - [ ] Proceed with GUI updater, confirm it runs without errors.
+
+## Client scenarios
+N.B. there's a more authoritative doc at: https://github.com/freedomofpress/securedrop-client/wiki/QA. We should look into merging the two.
 
 ### Scenario: Online mode
 
