@@ -9,10 +9,8 @@ Some of these may be a bit time-consuming, so we typically have a subset of devs
 - [ ] Create VM for accessing JI via Tor Browser: `qvm-create --template whonix-ws-16 --property netvm=sd-whonix --label orange sd-research`. Open Tor Browser in that VM and confirm you can log in to the Journalist Interface. This confirms that `sd-whonix` is configured correctly (but does not use `sd-proxy`).
 - [ ] Change the netvm to `sys-whonix` and confirm you can load the public Source Interface, but _not_ the Journalist Interface. (N.B. you must leave the netvm set to `sys-whonix`, otherwise `make clean` and `sdw-admin --uninstall` will fail.)
 
-### Verify mime handling in `sd-viewer`
-- [ ] Review default mime handler apps in `sd-viewer` 
-- [ ] Send a .desktop file that execute code, see what happens
-- [ ] Check macro execution default policy in libreoffice 
+### Verify default DispVM settings
+- [ ] Open a shell in a non-SDW VM, e.g. `sd-dev`. Download a PDF file and open it via: `qvm-open-in-dvm <pdf_file>`. Confirm it opens in a DispVM, and that the DispVM is based on `sd-viewer`.
 
 ### Packages
 - [  ] Ensure reproducibility of workstation packages: review hashes/diffoscope of Workstation Python packages (client, proxy, log, export), given wheels on pypi mirror. - done, see: https://github.com/freedomofpress/securedrop-debian-packaging/pull/156
@@ -27,7 +25,7 @@ Some of these may be a bit time-consuming, so we typically have a subset of devs
 
 ### Logging
 - [ ] Logs are send to sd-log VM
-- [x] No sensitive information is stored in sd-log - @redshiftzero has reviewed, review of resulting logging changes are merged
+- [ ] No warnings are displayed about logging denials (e.g. `sd-log` to `sd-log`; see https://github.com/freedomofpress/securedrop-workstation/issues/755)
 
 ## Client scenarios
 N.B. there's a more authoritative doc at: https://github.com/freedomofpress/securedrop-client/wiki/QA. We should look into merging the two.
