@@ -2,20 +2,12 @@
 
 Some scenarios require a supported printer. We're tracking compatible printers available to team members [here](https://docs.google.com/spreadsheets/d/1KN8L7vF6mQyfzhZTvmlUvY5USQrMy4n8HgihoymnH5k/edit#gid=0).
 
-For some scenarios, it can be helpful to have a VM with Tor Browser that can access the Journalist Interface. This one-line command in `dom0` will create an `sd-research` VM for this purpose:
-
-```
-qvm-create --template whonix-ws-15 --property netvm=sd-whonix --label orange sd-research
-```
-
-The netvm setting will prevent the `make clean` or `securedrop-admin --uninstall` tasks from working. In order to uninstall, run `qvm-prefs sd-research netvm sys-whonix`, which will allow `sd-whonix` to be removed completely.
-
 ## Qubes scenarios
 Some of these may be a bit time-consuming, so we typically have a subset of devs test these specific scenarios. In these scenarios, we try to validate the behavior of different components of the system. There's a separate section with detail on Client functionality specifically.
 
 ### Verify tor connection to Journalist API
-- [ ] Create VM for accessing JI via Tor Browser: `qvm-create --template whonix-ws-15 --property netvm=sd-whonix --label orange sd-research`. Open Tor Browser in that VM and confirm you can log in to the Journalist Interface. This confirms that `sd-whonix` is configured correctly (but does not use `sd-proxy`).
-- [ ] Change the netvm to `sys-whonix` and confirm you can load the public Source Interface, but _not_ the Journalist Interface.
+- [ ] Create VM for accessing JI via Tor Browser: `qvm-create --template whonix-ws-16 --property netvm=sd-whonix --label orange sd-research`. Open Tor Browser in that VM and confirm you can log in to the Journalist Interface. This confirms that `sd-whonix` is configured correctly (but does not use `sd-proxy`).
+- [ ] Change the netvm to `sys-whonix` and confirm you can load the public Source Interface, but _not_ the Journalist Interface. (N.B. you must leave the netvm set to `sys-whonix`, otherwise `make clean` and `sdw-admin --uninstall` will fail.)
 
 ### Verify mime handling in `sd-viewer`
 - [ ] Review default mime handler apps in `sd-viewer` 
