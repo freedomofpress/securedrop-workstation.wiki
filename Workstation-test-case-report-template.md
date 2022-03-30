@@ -11,7 +11,7 @@ When reporting the results of ad-hoc tests against SecureDrop Workstation, pleas
 _What were you trying to test?_
 
 ## Test steps:
-_How did you set up and perform your tests?_
+_How did you set up and perform your tests?_ (Consider copy/pasting from e.g. https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests)
 
 ## Test results:
 _What was the outcome?_
