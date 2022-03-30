@@ -11,6 +11,7 @@ Some of these may be a bit time-consuming, so we typically have a subset of devs
 
 ### Verify default DispVM settings
 - [ ] Open a shell in a non-SDW VM, e.g. `sd-dev`. Download a PDF file and open it via: `qvm-open-in-dvm <pdf_file>`. Confirm it opens in a DispVM, and that the DispVM is based on `sd-viewer`.
+- [ ] Open a shell in `sd-app` and find an already downloaded submission in `~/.securedrop_client/data/`. Run `xdg-open <file_path>` and confirm it opens in a DispVM, and that the DispVM is based on `sd-viewer`.
 
 ### Packages
 - [  ] Ensure reproducibility of workstation packages: review hashes/diffoscope of Workstation Python packages (client, proxy, log, export), given wheels on pypi mirror. - done, see: https://github.com/freedomofpress/securedrop-debian-packaging/pull/156
