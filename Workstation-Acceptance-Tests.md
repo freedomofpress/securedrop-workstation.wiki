@@ -11,10 +11,7 @@ qvm-create --template whonix-ws-15 --property netvm=sd-whonix --label orange sd-
 The netvm setting will prevent the `make clean` or `securedrop-admin --uninstall` tasks from working. In order to uninstall, run `qvm-prefs sd-research netvm sys-whonix`, which will allow `sd-whonix` to be removed completely.
 
 ## Qubes scenarios
-Some of these may be a bit time-consuming, so we typically have a subset of devs test these specific scenarios.
-
-### Client testing
-See https://github.com/freedomofpress/securedrop-client/wiki/QA.
+Some of these may be a bit time-consuming, so we typically have a subset of devs test these specific scenarios. In these scenarios, we try to validate the behavior of different components of the system. There's a separate section with detail on Client functionality specifically.
 
 ### Verify mime handling in sd-app
 - [ ] Behavior in client (e.g. mailto, http:// link w/ modified client that disables escaping)
@@ -39,7 +36,9 @@ See https://github.com/freedomofpress/securedrop-client/wiki/QA.
 ### Logging
 - [ ] Logs are send to sd-log VM
 - [x] No sensitive information is stored in sd-log - @redshiftzero has reviewed, review of resulting logging changes are merged
+
 ## Client scenarios
+N.B. there's a more authoritative doc at: https://github.com/freedomofpress/securedrop-client/wiki/QA. We should look into merging the two.
 
 ### Scenario: Online mode
 
