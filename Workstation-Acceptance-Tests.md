@@ -25,6 +25,10 @@ Some of these may be a bit time-consuming, so we typically have a subset of devs
 ## Client scenarios
 N.B. there's a more authoritative doc at: https://github.com/freedomofpress/securedrop-client/wiki/QA. We should look into merging the two.
 
+## GUI updater
+- [ ] Reboot the workstation after installing SDW. Confirm that the prelaunch updater window appears automatically after logging, prompting for an update.
+- [ ] Proceed with GUI updater, confirm it runs without errors.
+
 ### Scenario: Online mode
 
 > **Prerequisites:**
