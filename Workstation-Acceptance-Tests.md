@@ -13,9 +13,9 @@ The netvm setting will prevent the `make clean` or `securedrop-admin --uninstall
 ## Qubes scenarios
 Some of these may be a bit time-consuming, so we typically have a subset of devs test these specific scenarios. In these scenarios, we try to validate the behavior of different components of the system. There's a separate section with detail on Client functionality specifically.
 
-### Verify mime handling in sd-app
-- [ ] Behavior in client (e.g. mailto, http:// link w/ modified client that disables escaping)
-- [ ] Review default mime handler apps in sd-app
+### Verify tor connection to Journalist API
+- [ ] Create VM for accessing JI via Tor Browser: `qvm-create --template whonix-ws-15 --property netvm=sd-whonix --label orange sd-research`. Open Tor Browser in that VM and confirm you can log in to the Journalist Interface. This confirms that `sd-whonix` is configured correctly (but does not use `sd-proxy`).
+- [ ] Change the netvm to `sys-whonix` and confirm you can load the public Source Interface, but _not_ the Journalist Interface.
 
 ### Verify mime handling in `sd-viewer`
 - [ ] Review default mime handler apps in `sd-viewer` 
