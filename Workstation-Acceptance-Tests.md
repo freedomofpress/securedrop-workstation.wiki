@@ -10,8 +10,8 @@ qvm-create --template whonix-ws-15 --property netvm=sd-whonix --label orange sd-
 
 The netvm setting will prevent the `make clean` or `securedrop-admin --uninstall` tasks from working. In order to uninstall, run `qvm-prefs sd-research netvm sys-whonix`, which will allow `sd-whonix` to be removed completely.
 
-## Qubes scenarios - note to be split up among the team, do not run all these tests in regular testing (unless you realllly want to :))
-Some of these may be a bit time-consuming, we could have a subset of users test these specific scenarios
+## Qubes scenarios
+Some of these may be a bit time-consuming, so we typically have a subset of devs test these specific scenarios.
 
 #### Verify mime handling in sd-app
 - [ ] Behavior in client (e.g. mailto, http:// link w/ modified client that disables escaping)
