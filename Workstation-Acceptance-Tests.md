@@ -13,16 +13,19 @@ The netvm setting will prevent the `make clean` or `securedrop-admin --uninstall
 ## Qubes scenarios
 Some of these may be a bit time-consuming, so we typically have a subset of devs test these specific scenarios.
 
-#### Verify mime handling in sd-app
+### Client testing
+See https://github.com/freedomofpress/securedrop-client/wiki/QA.
+
+### Verify mime handling in sd-app
 - [ ] Behavior in client (e.g. mailto, http:// link w/ modified client that disables escaping)
 - [ ] Review default mime handler apps in sd-app
 
-#### Verify mime handling in `sd-viewer`
+### Verify mime handling in `sd-viewer`
 - [ ] Review default mime handler apps in `sd-viewer` 
 - [ ] Send a .desktop file that execute code, see what happens
 - [ ] Check macro execution default policy in libreoffice 
 
-#### Packages
+### Packages
 - [  ] Ensure reproducibility of workstation packages: review hashes/diffoscope of Workstation Python packages (client, proxy, log, export), given wheels on pypi mirror. - done, see: https://github.com/freedomofpress/securedrop-debian-packaging/pull/156
 
 ### RPC Policies
@@ -30,10 +33,10 @@ Some of these may be a bit time-consuming, so we typically have a subset of devs
 - [ ] Try to copy/paste from the Client to a non-SDW VM, e.g. `sd-dev`. Confirm you cannot.
 - [ ] Add the clipboard tags to `sd-dev` [as described in the docs](https://workstation.securedrop.org/en/stable/admin/managing_clipboard.html), and repeat the copy/paste procedure. Confirm it works. 
 
-#### Archive handling
+### Archive handling
 - [ ] What happens when a zip archive is submitted to the source interface?
 
-#### Logging
+### Logging
 - [ ] Logs are send to sd-log VM
 - [x] No sensitive information is stored in sd-log - @redshiftzero has reviewed, review of resulting logging changes are merged
 ## Client scenarios
