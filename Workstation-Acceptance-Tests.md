@@ -27,7 +27,7 @@ Some of these may be a bit time-consuming, so we typically have a subset of devs
 - [ ] Proceed with GUI updater, confirm it runs without errors.
 
 ## Client scenarios
-Some client tests do not require being run in a SecureDrop Workstation environment. The list of scenarios below is a complete list for full acceptance testing.
+Some client tests do not require being run in a SecureDrop Workstation environment. The list of scenarios below is a complete list for full acceptance testing, which should be done in the supported target Qubes environment.
 
 ### Scenario: Online mode
 
