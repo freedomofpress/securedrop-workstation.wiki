@@ -18,17 +18,17 @@ Some of these may be a bit time-consuming, we could have a subset of users test 
 - [ ] Review default mime handler apps in sd-app
 
 #### Verify mime handling in `sd-viewer`
-- [x] Review default mime handler apps in `sd-viewer` - @emkll has tested
-- [x] Send a .desktop file that execute code, see what happens - @emkll has tested
-- [x] Check macro execution default policy in libreoffice - @emkll has tested
+- [ ] Review default mime handler apps in `sd-viewer` 
+- [ ] Send a .desktop file that execute code, see what happens
+- [ ] Check macro execution default policy in libreoffice 
 
 #### Packages
-- [x] Ensure reproducibility of workstation packages: review hashes/diffoscope of Workstation Python packages (client, proxy, log, export), given wheels on pypi mirror. - done, see: https://github.com/freedomofpress/securedrop-debian-packaging/pull/156
+- [  ] Ensure reproducibility of workstation packages: review hashes/diffoscope of Workstation Python packages (client, proxy, log, export), given wheels on pypi mirror. - done, see: https://github.com/freedomofpress/securedrop-debian-packaging/pull/156
 
 ### RPC Policies
-- [x] Final audit of Qubes RPC policies - done, filed followup https://github.com/freedomofpress/securedrop-workstation/issues/509 but no release-blocking issues found
-#### Hardware/virtualization
-- [ ] Can we check if Hyperthreading is disabled in dom0 - see:  https://github.com/freedomofpress/securedrop-workstation/issues/257#issuecomment-582984346
+- [ ] Open a shell in a non-SDW VM, e.g. `sd-dev`. Run: `QUBES_GPG_DOMAIN=sd-gpg qubes-gpg-client -k`. Confirm that the request is denied, i.e. you do NOT see pubkey info for the SecureDrop Submission Key.
+- [ ] Try to copy/paste from the Client to a non-SDW VM, e.g. `sd-dev`. Confirm you cannot.
+- [ ] Add the clipboard tags to `sd-dev` [as described in the docs](https://workstation.securedrop.org/en/stable/admin/managing_clipboard.html), and repeat the copy/paste procedure. Confirm it works. 
 
 #### Archive handling
 - [ ] What happens when a zip archive is submitted to the source interface?
