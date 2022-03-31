@@ -19,7 +19,7 @@ Some of these may be a bit time-consuming, so we typically have a subset of devs
 - [ ] Add the clipboard tags to `sd-dev` [as described in the docs](https://workstation.securedrop.org/en/stable/admin/managing_clipboard.html), and repeat the copy/paste procedure. Confirm it works. 
 
 ### Logging
-- [ ] Logs are send to sd-log VM
+- [ ] Logs are sent to sd-log VM
 - [ ] No warnings are displayed about logging denials (e.g. `sd-log` to `sd-log`; see https://github.com/freedomofpress/securedrop-workstation/issues/755)
 
 ### GUI updater
