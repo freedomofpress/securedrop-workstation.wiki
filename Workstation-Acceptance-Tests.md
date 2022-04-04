@@ -272,7 +272,7 @@ Some client tests do not require being run in a SecureDrop Workstation environme
   - [ ] the reply is visible in the conversation view
   - [ ] the journalist's details are deleted from the client database
 - when a reply is deleted by a source:
-  - [ ] the reply is flagged as having being read in the client
+  - [ ] the reply still appears in the client, with no "read/deleted by source" indicator (until https://github.com/freedomofpress/securedrop-client/issues/889 is resolved)
 - when an individual file submission is deleted in the JI:
   - [ ] the submission is no longer listed in the conversation view
   - [ ] the submission files are deleted from the client data directory
