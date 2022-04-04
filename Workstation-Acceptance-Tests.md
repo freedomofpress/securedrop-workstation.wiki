@@ -89,6 +89,8 @@ Some client tests do not require being run in a SecureDrop Workstation environme
  
 #### Submissions
 
+For sample files in different formats, see [this GDrive folder](https://drive.google.com/drive/u/0/folders/1lyk2V15e7amI9OxvgUK_YhYIUVNDWJo0).
+
 ##### Preview
 
 - when **Download** is clicked on a submission:
