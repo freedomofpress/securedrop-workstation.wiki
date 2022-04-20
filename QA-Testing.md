@@ -36,6 +36,8 @@ The next time the preflight updater is run, it will apply all updates, in dom0 a
 4. Reboot the AppVM
 5. Now you can start running tests against the component rc
 
+**Tip:** If you are unsure about the available or installed packages, you can run the command `apt-cache policy <package>` in a TemplateVM or AppVM, e.g., `apt-cache policy securedrop-client`. It will tell you the exact version of the package that is available, as well as the package that will be installed next time the VM is updated.
+
 ## Preflight Testing
 
 The goal of preflight testing is ensure that the release has been properly deployed, and is ready for final deployment to production instances. For preflight testing, we host the new packages at https://apt-qa.freedom.press/, rather than https://apt.freedom.press/. The exact same packages, Release file, and corresponding detached signature, generated with the prod key, are used. We deploy those artifacts to apt-qa to provide final verification that the release will function well for real-world prod instances.
