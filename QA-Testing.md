@@ -33,6 +33,8 @@ The next time the preflight updater is run, it will apply all updates, in dom0 a
 
 The goal of preflight testing is ensure that the release has been properly deployed, and is ready for final deployment to production instances. For preflight testing, we host the new packages at https://apt-qa.freedom.press/, rather than https://apt.freedom.press/. The exact same packages, Release file, and corresponding detached signature, generated with the prod key, are used. We deploy those artifacts to apt-qa to provide final verification that the release will function well for real-world prod instances.
 
+The following is using `securedrop-client` as an example.
+
 1. Update `config.json` to `prod` if it isn't already
 2. Run `sdw-admin --apply`
 3. Edit the apt sources list in `sd-small-buster-template` to point to `apt-qa`
