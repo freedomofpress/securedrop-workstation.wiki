@@ -1,6 +1,6 @@
 _**The following instructions are for Release QA processes only and should not be used on production hardware or in production contexts.**_
 
-# dom0 Test
+# dom0 Testing
 ### Scenario Overview
 
 Three scenarios are supported through the `environment` key in `config.json`:
@@ -28,7 +28,7 @@ rm ~/.securedrop_launcher/sdw-update-status
 ```
 The next time the preflight updater is run, it will apply all updates, in dom0 and TemplateVMs, using apt-test.freedom.press and yum-test.securedrop.org.
 
-# Component-level Test
+# Component-level Testing
 ## Preflight Testing
 
 The goal of preflight testing is ensure that the release has been properly deployed, and is ready for final deployment to production instances. For preflight testing, we host the new packages at https://apt-qa.freedom.press/, rather than https://apt.freedom.press/. The exact same packages, Release file, and corresponding detached signature, generated with the prod key, are used. We deploy those artifacts to apt-qa to provide final verification that the release will function well for real-world prod instances.
