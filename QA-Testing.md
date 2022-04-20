@@ -42,4 +42,9 @@ The following is using `securedrop-client` as an example.
 5. Restart the template and `sd-app` if it's running
 6. Double click on the `securedrop-client` Desktop icon
 7. Confirm the correct version the the client appears on the login window
-8. Login and make sure your changes work 
+8. Login and make sure your changes work
+
+## Post-release Testing
+
+1. If not already on `prod`, update `config.json` to `prod` and provision VMs by running `sdw-admin --apply`
+2. Run `/opt/securedrop/launcher/sdw-launcher.py --skip-delta 0`
