@@ -31,8 +31,10 @@ The next time the preflight updater is run, it will apply all updates, in dom0 a
 # Component-level Testing
 ## Release candidate Testing
 1. Download the rc package you want to test from https://apt-test.freedom.press
-2. Install it in the appropriate TemplateVM and reboot the template as well as the VM you'll be testing your component in
-3. Now you can start running tests against the component rc
+2. Install it in the appropriate TemplateVM
+3. Power down the TemplateVM. Wait for this operation to finish.
+4. Reboot the AppVM
+5. Now you can start running tests against the component rc
 
 ## Preflight Testing
 
