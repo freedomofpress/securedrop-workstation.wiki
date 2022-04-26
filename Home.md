@@ -14,4 +14,4 @@ Welcome to the securedrop-workstation wiki!
 * [Deb packaging](https://github.com/freedomofpress/securedrop-workstation/wiki/Evaluating-new-deb-package-behavior)
 * [Request timeouts](https://github.com/freedomofpress/securedrop-workstation/wiki/Timeouts)
 * [Acceptance tests](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests)
-* [dom0 QA testing](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-dom0-QA-testing)
+* [QA Testing](https://github.com/freedomofpress/securedrop-workstation/wiki/QA-Testing)
