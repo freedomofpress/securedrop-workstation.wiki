@@ -14,7 +14,7 @@ This page contains various tips used by the `securedrop-workstation` developers.
 
 ## Switch between dev, staging, and prod
 
-1. Set `enviornment` to `dev`, `staging`, or `prod` and update server info in both config files: 
+1. Set `environment` to `dev`, `staging`, or `prod` and update server info in both config files: 
    * `/usr/share/securedrop-workstation-dom0-config/config.json`
    * `/srv/salt/sd/config.json` (as root)
 2. Update all VMs: `sdw-admin --apply`
