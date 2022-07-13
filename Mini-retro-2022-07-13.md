@@ -1,7 +1,7 @@
 # Mini Retro for the Qubes 4.1 SecureDrop Workstation July 2022 release
 
 Topic: Reproducible wheels CI test failure
-When: Wednesday, July 13 1:00–1:25pm (PST)
+When: Wednesday, July 13 1:00–1:25pm (PT)
 Facilitator: @creviera
 Note-taker: @gonzalo-bulnes
 
