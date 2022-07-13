@@ -5,7 +5,7 @@ Welcome to the securedrop-workstation wiki!
 * [2021-06-10: Sanitization and Export](https://github.com/freedomofpress/securedrop-workstation/wiki/Product-Meeting:-Sanitization-and-Export)
 
 ## Retros
-* [2022-07-13: Mini Retro for Qubes 4.1 SDW Release](https://github.com/freedomofpress/securedrop-workstation/wiki/20220713-Mini-Retro-for-Qubes-4.1-SDW-Release)
+* [2022-07-13: Mini Retro for Qubes 4.1 SDW Release](https://github.com/freedomofpress/securedrop-workstation/wiki/Mini-Retro-for-Qubes-4.1-SDW-Release-%5B20220713%5D)
 
 ## Notes
 * [Developer tips and tricks](https://github.com/freedomofpress/securedrop-workstation/wiki/Developer-Tips-&-Tricks)
