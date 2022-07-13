@@ -1,45 +1,40 @@
 # Mini Retro for the Qubes 4.1 SecureDrop Workstation July 2022 release
 
-Topic: Reproducible wheels CI test failure
-When: Wednesday, July 13 1:00–1:25pm (PT)
-Facilitator: @creviera
-Note-taker: @gonzalo-bulnes
+**Topic**: Reproducible wheels CI test failure
+
+**When**: Wednesday, July 13 1:00–1:25pm (PT)
+
+**Facilitator**: @creviera
+
+**Note-taker**: @gonzalo-bulnes
 
 ## Why are we having this retro?
 
-This retro will be done synchronously. This is not a blameless postmortem. There wasn't a major incident, and nothing happened on prod. This meeting's purpose is to broaden our understanding of https://github.com/freedomofpress/securedrop-debian-packaging/issues/350, which was quickly fixed on release day. None of us fully understood why this was all of a sudden broken, but we were able to come up with a solution. Since we didn't have enough time to fully evaluate it, let's discuss what happened after the release.
+This retro will be done synchronously. This is not a blameless postmortem. There wasn't a major incident that happened on prod. This meeting's purpose is to broaden our understanding of https://github.com/freedomofpress/securedrop-debian-packaging/issues/350, which was quickly fixed on release day. None of us fully understood why this was all of a sudden broken, but we were able to come up with a solution. Since we didn't have enough time to fully evaluate it, let's discuss what happened after the release.
 
 ## Reconstructed event timeline: what happened when?
-2022-01-13 - 2022-05-03 : Added initial Bullseye support for installation/provisioning
-2022-03-29 - 2022-05-24 : SecureDrop 2.4.0 development, QA, and release
-2022-04-13 - 2022-05-17 : Added initial Bullseye support for templates
-2022-04-14 - 2022-06-06 : Added apt-test nightlies component and CI jobs for components
-2022-06-07              : fedora-34 reached EOL
-2022-06-13              : Released securedrop-keyring for Buster and Bullseye
-2022-06-21 - PRESENT    : Pilot communications around the release and guided installs
-2022-06-29 - 2022-07-06 : Released all Qubes 4.1 RPMs and debian packages
-2022-07-04              : SecureDrop release key expired
-2022-06-06 - PRESENT    : QA + hardware testing
 2022-06-22              : reprotest-wheels first fails while reviewing #349
+
 2022-06-23              : "reprotest-wheels stalls installing python-dateutil" (#350) opened
+
 2022-07-06 - 2022-07-07 : Qubes 4.1 SDW released
+
 2022-07-07              : #350 became a release blocker and was ultimately fixed
-2022-07-11              : Qubes 4.1 SDW docs released
-2022-07-12 - PRESENT    : Qubes 4.1 SDW retros begin
-2022-08-04              : Debian Buster EOL / Qubes 4.0 will reach its EOL
 
 ## Open Questions
 
-Could we start off with a recap on how issue #350 was discovered?
-How was this issue fixed?
-What did we not understand at the time?
-What do we know now?
+(See answers in the notes section below.)
 
-(See notes below.)
+* Could we start off with a recap on how issue #350 was discovered?
+
+* How was this issue fixed?
+
+* What did we not understand at the time?
+
+* What do we know now?
 
 ## Notes
 
-- Scope: issue #350
 - This is not a PIR. Goal: learning from experience, from the people who did the investigation and cut the trade offs.
 - @cfm: Issue arose while reviewing #349 (which is unrelated). That PR included CI changes, but no Python tool chain changes. Approved on passing CI, that was failing in a non-obvious way. Had seen flakiness recently, but became clear the `python-dateutils` was specifically failing. Opened #350. Merge blocker, but not release blocker yet at that point. The failure _may_ have started in the previous days.
 Initial repro: build-sync-wheels failing for `securedrop-client` specifically.
