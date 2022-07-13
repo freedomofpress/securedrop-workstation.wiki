@@ -55,5 +55,5 @@ Hint for future work in that direction: (KM) "-no-binary just means it doesn't i
 ## Action items
 
 * @creviera will make next mini retro more than 25 minutes (or will plan ahead more by asking the subject-matter expert how long they think it'll take first before scheduling)
-* @creviera to create an issue around documenting how and why we maintain images of our build containers for nightlies and the process we use to test a new container before pushing it to quay.io (see https://github.com/freedomofpress/securedrop-debian-packaging/pull/317)
+* @creviera to create an issue around documenting how and why we maintain images of our build containers for nightlies and the process we use to test a new container before pushing it to quay.io (DONE: See https://github.com/freedomofpress/securedrop-debian-packaging/issues/363)
 * @cfm and @legoktm will continue investigation around how python builds packages from source and why just pinning the correct version of setuptools doesn't fix the problem, and report findings in #350. (Once #350 investigation work is complete, it would be great to see a followup knowledge share on python bootstrapping problems and dependency resolution and issue(s) to simplify/ improve our tests and builder.)
