@@ -11,13 +11,15 @@
 This retro will be done synchronously. This is not a blameless postmortem. There wasn't a major incident that happened on prod. This meeting's purpose is to broaden our understanding of https://github.com/freedomofpress/securedrop-debian-packaging/issues/350, which was quickly fixed on release day. None of us fully understood why this was all of a sudden broken, but we were able to come up with a solution. Since we didn't have enough time to fully evaluate it, let's discuss what happened after the release.
 
 ## Reconstructed event timeline: what happened when?
-2022-06-22              : reprotest-wheels first fails while reviewing #349
+2022-06-22              : reprotest-wheels first fails while reviewing #349 (decide to capture in a separate issue)
 
-2022-06-23              : "reprotest-wheels stalls installing python-dateutil" (#350) opened
+2022-06-23              : Issue #350 opened to capture failure
 
-2022-07-06 - 2022-07-07 : Qubes 4.1 SDW released
+2022-07-06              : Begin releasing packages for Qubes 4.1
 
 2022-07-07              : #350 became a release blocker and was ultimately fixed
+
+2022-07-07              : Finish releasing packages for Qubes 4.1
 
 ## Open Questions
 
