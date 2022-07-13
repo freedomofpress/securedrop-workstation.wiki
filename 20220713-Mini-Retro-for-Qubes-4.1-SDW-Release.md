@@ -1,5 +1,3 @@
-# Mini Retro
-
 **Topic**: Reproducible wheels CI test failure
 
 **When**: Wednesday, July 13 1:00–1:25pm (PT)
