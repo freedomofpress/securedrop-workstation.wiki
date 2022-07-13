@@ -1,4 +1,4 @@
-# Mini Retro for the Qubes 4.1 SecureDrop Workstation July 2022 release
+# Mini Retro
 
 **Topic**: Reproducible wheels CI test failure
 
