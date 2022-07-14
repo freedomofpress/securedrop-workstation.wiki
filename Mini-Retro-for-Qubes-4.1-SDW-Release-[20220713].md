@@ -8,7 +8,7 @@
 
 ## Why are we having this retro?
 
-This retro will be done synchronously. This is not a blameless postmortem. There wasn't a major incident that happened on prod. This meeting's purpose is to broaden our understanding of https://github.com/freedomofpress/securedrop-debian-packaging/issues/350, which was quickly fixed on release day. None of us fully understood why this was all of a sudden broken, but we were able to come up with a solution. Since we didn't have enough time to fully evaluate it, let's discuss what happened after the release.
+This retro will be done synchronously. This is not a blameless postmortem. There wasn't a major incident that happened on prod. This meeting's purpose is to broaden our understanding of https://github.com/freedomofpress/securedrop-debian-packaging/issues/350, which was quickly fixed on release day. None of us fully understood at the time why the reproducible wheels test was failing, but we were able to come up with a fix nonetheless. Now that we have time for deeper inspection into the issue, let's discuss and find out more about what we still don't know.
 
 ## Reconstructed event timeline: what happened when?
 2022-06-22              : reprotest-wheels first fails while reviewing #349 (decide to capture in a separate issue)
