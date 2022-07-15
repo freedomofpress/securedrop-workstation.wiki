@@ -25,7 +25,7 @@ How to
 1. Install OBS Studio v26 or higher. ([Official docs][obs-install])
    Qubes OS:
    1. Clone the `debian-11` template. (e.g. `qvm-clone debian-11 debian-11-screenshare`)
-   1. Install OBS Studio in your new template. (e.g. `sudo dnf install obs-studio v4l2loopback-dkms`)
+   1. Install OBS Studio in your new template. (e.g. `sudo apt install obs-studio v4l2loopback-dkms`)
    1. Install the videoconferencing app you want to use in that template. (e.g. `sudo dnf install chromium` for Google Meet)
    3. Create an AppVM from that template.
 1. Connect your HDMI capture device USB, make it available to the AppVM.
