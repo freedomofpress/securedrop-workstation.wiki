@@ -95,7 +95,7 @@ Copy individual files to `/opt/venvs/securedrop-packagename/lib/python3.5/site-p
 If you already have SecureDrop Workstation installed, this is easy. In `dom0`, create a VM with Tor Browser that uses `sd-whonix` as its NetVM, e.g.: 
 
 ```bash
-$ qvm-create sd-journalist --template whonix-ws-15 --label orange --property netvm=sd-whonix
+$ qvm-create sd-journalist --template whonix-ws-16 --label orange --property netvm=sd-whonix
 ```
 
 The use of `sd-whonix` ensures that the VM has access to the authentication token for the Journalist Interface hidden service. **Note:** You must temporarily change the NetVM, e.g., to `sys-whonix`, before uninstalling SecureDrop Workstation or running `make clean`; otherwise, the destruction of the `sd-whonix` VM will fail due to it being in use.
