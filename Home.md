@@ -19,3 +19,7 @@ Welcome to the securedrop-workstation wiki!
 * [Building the dom0 config RPM](https://github.com/freedomofpress/securedrop-workstation/wiki/Building-securedrop-workstation-dom0-config-RPM-package)
 * [Acceptance tests](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests)
 * [QA Testing](https://github.com/freedomofpress/securedrop-workstation/wiki/QA-Testing)
+
+## Logs
+
+* [Example `make dev` output, 2022-08-04](https://gist.github.com/eloquence/26887ea3f3b62ad48ae89e65950cf3fb)
