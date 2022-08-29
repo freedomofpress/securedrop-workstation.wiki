@@ -5,6 +5,7 @@ Overview
 
 - HDMI capture devices (e.g. MiraBox HS321, or HS3217) act like a secondary display.
 - They can be used to make the content of screens available to an AppVM, or a different computer (e.g. by mirroring a primary display).
+- On Linux, `mpv` can be used as lightweight way to share a fullscreen in a simple Google Meet, Zoom meeting etc.
 - OBS Studio allows to edit output of the MiraBox and make it available as a _virtual camera_.
 - OBS Studio also allows to combine multiple inputs if you want to. (e.g. to show your screen **and** your webcam)
 - Most videoconferencing apps can use that _virtual camera_ as if it was your usual webcam.
@@ -19,8 +20,17 @@ Caveats
 - OBS Studio installation is simpler on Debian than it is on Fedora.
 - The virtual camera feature became available on v26, which is available on Debian 11 and higher.
 
-How to
-------
+`mpv` How to
+------------
+1. Install `mpv` in the template that you use Google Meet/Zoom etc from (or: non-Qubes machine)
+1. Connect your HDMI capture device USB, make it available to the AppVM.
+1. Connect an HDMI cable from your laptop to the input of the capture device.
+1. Run `mpv av://v4l2:/dev/video[INSERT NUMBER OF VIDEO CAPTURE DEVICE] --profile=low-latency --demuxer-lavf-o=video_size=1920x1080,input_format=mjpeg`
+1. Share the `mpv` application window in Gmeet/Zoom (in Gmeet, make sure the send-resolution is set to 720p in settings)
+1. You can use your regular webcam normally if you want that sort of human connection
+
+OBS How to 
+----------
 
 1. Install OBS Studio v26 or higher. ([Official docs][obs-install])
    Qubes OS:
