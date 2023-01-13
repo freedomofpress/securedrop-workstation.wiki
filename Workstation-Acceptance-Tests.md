@@ -4,6 +4,12 @@ Some scenarios require a supported printer. We're tracking compatible printers a
 
 Also see https://drive.google.com/drive/u/0/folders/1lyk2V15e7amI9OxvgUK_YhYIUVNDWJo0 for different types of file submissions we'll want to test for printing and display (mostly pulled from https://file-examples.com/).
 
+## Internationalization ([reference](https://github.com/freedomofpress/securedrop-client/wiki/Internationalization))
+
+At least one tester should check that:
+
+- [ ] Under the `LANG=en_XA` pseudolocale, all GUI strings like `foo` are correctly wrapped like `[!foo!]`.  (Any string *not* so wrapped is missing its `gettext()` wrapper.)
+
 ## Qubes scenarios
 Some of these may be a bit time-consuming, so we typically have a subset of devs test these specific scenarios. In these scenarios, we try to validate the behavior of different components of the system. There's a separate section with detail on Client functionality specifically.
 
