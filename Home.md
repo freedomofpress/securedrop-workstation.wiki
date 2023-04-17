@@ -7,8 +7,9 @@ Welcome to the securedrop-workstation wiki!
 ## Retros
 * [2022-07-13: Mini Retro for Qubes 4.1 SDW Release](https://github.com/freedomofpress/securedrop-workstation/wiki/Mini-Retro-for-Qubes-4.1-SDW-Release-%5B20220713%5D)
 
-## Notes
+## Developer resources
 * [Developer tips and tricks](https://github.com/freedomofpress/securedrop-workstation/wiki/Developer-Tips-&-Tricks)
+* [Scalability & Performance](https://github.com/freedomofpress/securedrop-client/wiki/Scalability-&-Performance)
 * [dom0 RPM updates](https://github.com/freedomofpress/securedrop-workstation/wiki/dom0-RPM-updates)
 * [Updater Troubleshooting](https://github.com/freedomofpress/securedrop-workstation/wiki/Updater-Troubleshooting)
 * [Request timeouts](https://github.com/freedomofpress/securedrop-workstation/wiki/Timeouts)
