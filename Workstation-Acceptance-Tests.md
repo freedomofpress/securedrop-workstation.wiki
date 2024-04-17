@@ -25,11 +25,17 @@ Some of these may be a bit time-consuming, so we typically have a subset of devs
 ### RPC Policies
 - [ ] Open a shell in a non-SDW VM, e.g. `sd-dev`. Run: `QUBES_GPG_DOMAIN=sd-gpg qubes-gpg-client -k`. Confirm that the request is denied, i.e. you do NOT see pubkey info for the SecureDrop Submission Key.
 - [ ] Try to copy/paste from the Client to a non-SDW VM, e.g. `sd-dev`. Confirm you cannot.
-- [ ] Add the clipboard tags to `sd-dev` [as described in the docs](https://workstation.securedrop.org/en/stable/admin/managing_clipboard.html), and repeat the copy/paste procedure. Confirm it works. 
+- [ ] Add the clipboard tags to `sd-dev` [as described in the docs](https://workstation.securedrop.org/en/stable/admin/managing_clipboard.html), and repeat the copy/paste procedure. Confirm it works.
+- [ ] `/etc/qubes/policy.d/` contains 2 `xx-securedrop-workstation.policy` files (todo: more testing to ensure default deny in place for SD VMs on new qrexec policies)
 
 ### Logging
 - [ ] Logs are sent to sd-log VM
 - [ ] No warnings are displayed about logging denials (e.g. `sd-log` to `sd-log`; see https://github.com/freedomofpress/securedrop-workstation/issues/755)
+
+### VM wellbeing
+- [ ] Inspect individual VMs with `sudo journalctl` while performing regular system testing and look for relevant errors/warnings (todo: needs a bit clearer instruction for testers)
+- [ ] Apparmor is running on VMs (`sudo apparmor_status` - nothing unconfined)
+- [ ] grsec kernel is installed on VMs
 
 ### GUI updater
 - [ ] Reboot the workstation after installing SDW. Confirm that the prelaunch updater window appears automatically after logging, prompting for an update.
