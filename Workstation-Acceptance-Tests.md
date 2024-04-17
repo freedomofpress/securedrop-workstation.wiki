@@ -118,6 +118,21 @@ Some client tests do not require being run in a SecureDrop Workstation environme
    - [ ] when the submission filename is clicked, a dispVM is started.
    - [ ] after the dispVM starts, the submission is displayed in Image Viewer
    - [ ] when Image Viewer is closed, the dispVM shuts down
+- For an audio submission:
+   - [ ] when the submission filename is clicked, a dispVM is started.
+   - [ ] After the dispVM starts, the submission is played in Audacious
+   - [ ] Sound is audible
+   - [ ] when Audacious is closed, the dispVM shuts down
+- For a video submission:
+   - [ ] when the submission filename is clicked, a dispVM is started.
+   - [ ] After the dispVM starts, the submission is played in Totem
+   - [ ] Sound is audible if applicable
+   - [ ] when Totem is closed, the dispVM shuts down
+- For a compressed (archive) submission:
+   - [ ] when the submission filename is clicked, a dispVM is started.
+   - [ ] After the dispVM starts, the submission is opened in FileRoller
+   - [ ] Individual files can be extracted and previewed
+   - [ ] when FileRoller is closed, the dispVM shuts down
   
 ##### Export
 
