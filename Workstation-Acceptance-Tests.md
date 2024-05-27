@@ -4,6 +4,11 @@ Some scenarios require a supported printer. We're tracking compatible printers a
 
 Also see https://drive.google.com/drive/u/0/folders/1lyk2V15e7amI9OxvgUK_YhYIUVNDWJo0 for different types of file submissions we'll want to test for printing and display (mostly pulled from https://file-examples.com/).
 
+Possible ways to break up testing:
+* Tester A: il8n/locale testing, network tests (Tor/JI), large file sizes
+* Tester B: Export scenarios, source and conversation deletion scenarios
+* Tester C: User story: first-time user (making notes on ease of use and usability, assume lack of Qubes mental model); updater testing; sd-log testing and provisioning
+
 ## Internationalization ([reference](https://github.com/freedomofpress/securedrop-client/wiki/Internationalization))
 
 At least one tester should check that:
