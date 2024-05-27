@@ -139,7 +139,16 @@ Some client tests do not require being run in a SecureDrop Workstation environme
    - [ ] After the dispVM starts, the submission is opened in FileRoller
    - [ ] Individual files can be extracted and previewed
    - [ ] when FileRoller is closed, the dispVM shuts down
-  
+
+###### Batch submission actions
+- For a given source:
+   - [ ] "Download all" is available
+   - [ ] "Export all" is available
+   - [ ] "Export all" shows a modal warning when not all files have been downloaded prior to export
+       - [ ] Accepting the warning opens the export dialog (there is a known UI bug with export dialog size when the dialog is launched this way)
+  - [ ] "Export conversation transcript" generates and exports a plaintext transcript that includes message text and file information
+      - [ ] For downloaded files, the filename as submitted is included in the transcript
+   
 ##### Export
 
 - When **Export** is first clicked on a submission:
@@ -164,6 +173,8 @@ Some client tests do not require being run in a SecureDrop Workstation environme
     - [ ] a failure message is displayed and the user is prompted to enter the password again
   - When the user enters an valid Export USB password and clicks **Next**:
     - [ ] the file is saved to the Export USB and a success message is shown
+  - When the user encounters error state(s) during export:
+    - [ ] a user-facing message (rather than an `EXPORT_ERROR_CODE` style message) is shown 
 - When the user detaches the Export USB and mounts it on another VM or computer:
   - [ ] the decrypted submission(s) is available in on the Export USB, in a directory `sd-export-<timestamp>/export_data`
 
@@ -177,7 +188,7 @@ Some client tests do not require being run in a SecureDrop Workstation environme
   - [ ] a "Printing..." message is displayed
   - [ ] the X Printer Panel dialog is displayed with the printer selected
 - When the user clicks **Print** in the X Printer Panel:
-  - [ ] the submission is printed successflly.
+  - [ ] the submission is printed successfully.
 - [ ] A multi-page document can be printed successfully
 
 #### Closing the client
