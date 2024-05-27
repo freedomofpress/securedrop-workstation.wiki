@@ -4,10 +4,23 @@ Some scenarios require a supported printer. We're tracking compatible printers a
 
 Also see https://drive.google.com/drive/u/0/folders/1lyk2V15e7amI9OxvgUK_YhYIUVNDWJo0 for different types of file submissions we'll want to test for printing and display (mostly pulled from https://file-examples.com/).
 
-Possible ways to break up testing:
-* Tester A: il8n/locale testing, network tests (Tor/JI), large file sizes
-* Tester B: Export scenarios, source and conversation deletion scenarios
-* Tester C: User story: first-time user (making notes on ease of use and usability, assume lack of Qubes mental model); updater testing; sd-log testing and provisioning
+Possible way to break up testing:
+* Tester A: User story: International user. il8n/locale testing, network tests (Tor/JI), large file sizes (submit/download/view/export)
+* Tester B: User story: Longstanding user. Export scenarios, multiple file type previews (including zip files), source and conversation deletion scenarios. [Eventually: integrations, eg Signal, DZ].
+* Tester C: User story: new user (making notes on ease of use and usability, assume lack of Qubes mental model): provisioning, updater testing; sd-log testing, docs review
+
+Creative/exploratory testing:
+Beyond the test plan, it's helpful to be a bit creative in a way that simulates a normal user - with emphasis on the last part. (Clicking a button a few times to see if there are any adverse effects on the UI - helpful! Using an automated framework to spam the GUI with hundreds of clicks per second to see what happens - less helpful!). Document any exploratory testing, impressions and observations, and ideally, include steps for others to reproduce your findings.
+
+Some examples:
+
+* Qubes-related interactions: How's updating? How's attaching, removing, and interacting with peripheral devices? Do our docs clearly state how to recover from scenarios such as failed network connection, failed updates, etc? What happens if you disconnect the network in the middle of an update, use toxiproxy to simulate slow downloads, etc?
+* Large file issues: Can large files be downloaded and/or moved between VMs? Can conditions be introduced that would make some large file downloads problematic (eg: a several-megabyte file)?
+* Large volume of submissions: What happens when there are lots of submissions on the server?
+* Impatient/hurried user: What are your observations if you approach your testing session from the point of view of being in a hurry, short on time, rapidly clicking, etc 
+
+Some of the feedback may be bug reports and/or UX observations that aren't directly bug reports.
+
 
 ## Internationalization ([reference](https://github.com/freedomofpress/securedrop-client/wiki/Internationalization))
 
