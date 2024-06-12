@@ -32,32 +32,7 @@ At least one tester should check that:
 ## Qubes scenarios
 Some of these may be a bit time-consuming, so we typically have a subset of devs test these specific scenarios. In these scenarios, we try to validate the behavior of different components of the system. There's a separate section with detail on Client functionality specifically.
 
-### Verify tor connection to Journalist API
-- [ ] Create VM for accessing JI via Tor Browser: `qvm-create --template whonix-ws-16 --property netvm=sd-whonix --label orange sd-research`. Open Tor Browser in that VM and confirm you can log in to the Journalist Interface. This confirms that `sd-whonix` is configured correctly (but does not use `sd-proxy`).
-- [ ] Change the netvm to `sys-whonix` and confirm you can load the public Source Interface, but _not_ the Journalist Interface. (N.B. you must leave the netvm set to `sys-whonix`, otherwise `make clean` and `sdw-admin --uninstall` will fail.)
-
-### Verify default DispVM settings
-- [ ] Open a shell in a non-SDW VM, e.g. `sd-dev`. Download a PDF file and open it via: `qvm-open-in-dvm <pdf_file>`. Confirm it opens in a DispVM, and that the DispVM is based on `sd-viewer`.
-- [ ] Open a shell in `sd-app` and find an already downloaded submission in `~/.securedrop_client/data/`. Run `xdg-open <file_path>` and confirm it opens in a DispVM, and that the DispVM is based on `sd-viewer`.
-
-### RPC Policies
-- [ ] Open a shell in a non-SDW VM, e.g. `sd-dev`. Run: `QUBES_GPG_DOMAIN=sd-gpg qubes-gpg-client -k`. Confirm that the request is denied, i.e. you do NOT see pubkey info for the SecureDrop Submission Key.
-- [ ] Try to copy/paste from the Client to a non-SDW VM, e.g. `sd-dev`. Confirm you cannot.
-- [ ] Add the clipboard tags to `sd-dev` [as described in the docs](https://workstation.securedrop.org/en/stable/admin/managing_clipboard.html), and repeat the copy/paste procedure. Confirm it works.
-- [ ] `/etc/qubes/policy.d/` contains 2 `xx-securedrop-workstation.policy` files (todo: more testing to ensure default deny in place for SD VMs on new qrexec policies)
-
-### Logging
-- [ ] Logs are sent to sd-log VM
-- [ ] No warnings are displayed about logging denials (e.g. `sd-log` to `sd-log`; see https://github.com/freedomofpress/securedrop-workstation/issues/755)
-
-### VM wellbeing
-- [ ] Inspect individual VMs with `sudo journalctl` while performing regular system testing and look for relevant errors/warnings (todo: needs a bit clearer instruction for testers)
-- [ ] Apparmor is running on VMs (`sudo apparmor_status` - nothing unconfined)
-- [ ] grsec kernel is installed on VMs
-
-### GUI updater
-- [ ] Reboot the workstation after installing SDW. Confirm that the prelaunch updater window appears automatically after logging, prompting for an update.
-- [ ] Proceed with GUI updater, confirm it runs without errors.
+The Qubes scenarios are tracked in the [requirements tracing document](https://docs.google.com/document/d/1HA9U-PZtMm7NdcYBy7D724svu1HVF0zZtSyjEL0OkbM/edit?usp=sharing). This is an effort to ensure most (if not all system functionality) is covered by QA / automated tests. This temporarily lives in a google doc, but the goal to move it to the repository itself and have each requirement mapped to its implementation and respective test with the help of a tool like [OpenFastTrace](https://github.com/itsallcode/openfasttrace/).
 
 ## Client scenarios
 Some client tests do not require being run in a SecureDrop Workstation environment. The list of scenarios below is a complete list for full acceptance testing, which should be done in the supported target Qubes environment.
