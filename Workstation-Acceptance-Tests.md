@@ -5,9 +5,18 @@ Some scenarios require a supported printer. We're tracking compatible printers a
 Also see https://drive.google.com/drive/u/0/folders/1lyk2V15e7amI9OxvgUK_YhYIUVNDWJo0 for different types of file submissions we'll want to test for printing and display (mostly pulled from https://file-examples.com/).
 
 Possible way to break up testing:
-* Tester A: User story: International user. il8n/locale testing, network tests (Tor/JI), large file sizes (submit/download/view/export)
-* Tester B: User story: Longstanding user. Export scenarios, multiple file type previews (including zip files), source and conversation deletion scenarios. [Eventually: integrations, eg Signal, DZ].
-* Tester C: User story: new user (making notes on ease of use and usability, assume lack of Qubes mental model): provisioning, updater testing; sd-log testing, docs review
+- **Scenario A: International user**   il8n/locale testing, network tests (Tor/JI), large file sizes (submit/download/view)
+- **Scenario B: Longstanding user**
+Export scenarios (veracrypt, LUKS and print);  export docs review, multiple file type previews (including zip files), source and conversation deletion scenarios. [Eventually: integrations, eg Signal, DZ].
+- **Scenario C - new user**
+(making notes on ease of use and usability, assume lack of Qubes mental model): provisioning, updater testing; docs review
+- **Scenario D: admin installing**
+Admin familiar with Qubes going through the installation documentation; ensuring old conversations are recovered.
+- **Scenario E: admin troubleshooting**
+ updater failures; connectivity issues; unable to troubleshoot alone and process to request support
+- **Scenario F: Occasionally-connected user**
+going back and forth between an authenticated session and offline mode
+
 
 Creative/exploratory testing:
 Beyond the test plan, it's helpful to be a bit creative in a way that simulates a normal user - with emphasis on the last part. (Clicking a button a few times to see if there are any adverse effects on the UI - helpful! Using an automated framework to spam the GUI with hundreds of clicks per second to see what happens - less helpful!). Document any exploratory testing, impressions and observations, and ideally, include steps for others to reproduce your findings.
