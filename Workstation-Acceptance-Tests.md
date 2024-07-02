@@ -17,7 +17,7 @@ Possible way to break up testing:
   - [ ] [export scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#export) with Veracrypt device
   - [ ] provision LUKS device according to the [export docs](https://workstation.securedrop.org/en/stable/admin/provisioning_usb.html#creating-a-luks-encrypted-drive)
   - [ ] [export scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#export) with LUKS device
-  - [ ] source and conversation deletion scenarios.
+  - [ ] source and conversation deletion scenarios (part of [this](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#sources))
 - **Scenario C - new user** (making notes on ease of use and usability, assume lack of Qubes mental model)
   - [ ] provisioning
   - [ ] updater testing
