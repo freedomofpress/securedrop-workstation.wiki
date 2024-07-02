@@ -30,6 +30,7 @@ Possible way to break up testing:
   - [ ] connectivity issues, unable to troubleshoot alone and process to request support
 - **Scenario F: Occasionally-connected user**
   - [ ] going back and forth between an authenticated session and offline mode
+  - [ ] [offline mode scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#scenario-offline-mode-without-existing-data)
 
 
 Creative/exploratory testing:
