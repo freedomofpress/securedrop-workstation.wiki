@@ -6,7 +6,7 @@ Also see https://drive.google.com/drive/u/0/folders/1lyk2V15e7amI9OxvgUK_YhYIUVN
 
 Possible way to break up testing:
 - **Scenario A: International user** 
-  - [ ] il8n/locale testing
+  - [ ] [il8n/locale testing](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#internationalization-reference)
   - [ ] network tests (Tor/JI) - how do we simulate network conditions?
   - [ ] large file sizes (submit/download/view)
     - [ ] download large document (10+MB)
