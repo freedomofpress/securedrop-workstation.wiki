@@ -12,11 +12,11 @@ Possible way to break up testing:
     - [ ] download large document (10+MB)
     - [ ] view large document
 - **Scenario B: Longstanding user** - Export scenarios (veracrypt, LUKS and print)
-  - [ ] download multiple file type previews (including zip files),
+  - [ ] pupulate submissions list with multiple file type previews (including zip files),
   - [ ] provision Veracrypt device according to [the docs](https://workstation.securedrop.org/en/stable/admin/provisioning_usb.html#creating-a-veracrypt-encrypted-drive)
-  - [ ] export successfully to Veracrypt provisioned device
+  - [ ] [export scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#export) with Veracrypt device
   - [ ] provision LUKS device according to the [export docs](https://workstation.securedrop.org/en/stable/admin/provisioning_usb.html#creating-a-luks-encrypted-drive)
-  - [ ] export successfully to LUKS device
+  - [ ] [export scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#export) with LUKS device
   - [ ] source and conversation deletion scenarios.
 - **Scenario C - new user** (making notes on ease of use and usability, assume lack of Qubes mental model)
   - [ ] provisioning
