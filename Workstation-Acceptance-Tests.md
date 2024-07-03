@@ -14,15 +14,14 @@ Possible way to break up testing:
   - [ ] provision LUKS device according to the [export docs](#creating-a-luks-encrypted-drive)
   - [ ] [large dataset scenario](#scenario-large-dataset) (submit/download/view)
 - **Scenario C - new user** (making notes on ease of use and usability, assume lack of Qubes mental model)
+  - [ ] updater testing, including failure situations
   - [ ] [scenario: online mode](#scenario-online-mode)
   - [ ] [scenario: client and journalist interface both in use](#scenario-client-and-journalist-interface-both-in-use)
-  - [ ] updater testing
-  - [ ] docs review
 - **Scenario D: admin installing** Admin familiar with Qubes going through the installation documentation;
   - [ ] provisioning
   - [ ] ensuring old conversations are recovered
 - **Scenario E: admin troubleshooting**
-  - [ ] updater failures;
+  - [ ] updater failures
   - [ ] connectivity issues, unable to troubleshoot alone and process to request support
 - **Scenario F: Occasionally-connected user**
   - [ ] network tests (Tor/JI)
