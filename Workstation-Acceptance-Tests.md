@@ -7,8 +7,6 @@ Also see https://drive.google.com/drive/u/0/folders/1lyk2V15e7amI9OxvgUK_YhYIUVN
 Possible way to break up testing:
 - **Scenario A: International user** 
   - [ ] [il8n/locale testing](#internationalization-reference)
-  - [ ] [scenario: online mode](#scenario-online-mode)
-  - [ ] [scenario: client and journalist interface both in use](#scenario-client-and-journalist-interface-both-in-use)
 - **Scenario B: Longstanding user** - Export scenarios (veracrypt, LUKS and print)
   - [ ] populate submissions list with multiple file type previews (including zip files),
   - [ ] provision Veracrypt device according to [the docs](#creating-a-veracrypt-encrypted-drive)
@@ -16,10 +14,12 @@ Possible way to break up testing:
   - [ ] provision LUKS device according to the [export docs](#creating-a-luks-encrypted-drive)
   - [ ] [large dataset scenario](#scenario-large-dataset) (submit/download/view)
 - **Scenario C - new user** (making notes on ease of use and usability, assume lack of Qubes mental model)
-  - [ ] provisioning
+  - [ ] [scenario: online mode](#scenario-online-mode)
+  - [ ] [scenario: client and journalist interface both in use](#scenario-client-and-journalist-interface-both-in-use)
   - [ ] updater testing
   - [ ] docs review
 - **Scenario D: admin installing** Admin familiar with Qubes going through the installation documentation;
+  - [ ] provisioning
   - [ ] ensuring old conversations are recovered
 - **Scenario E: admin troubleshooting**
   - [ ] updater failures;
