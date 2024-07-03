@@ -7,11 +7,9 @@ Also see https://drive.google.com/drive/u/0/folders/1lyk2V15e7amI9OxvgUK_YhYIUVN
 Possible way to break up testing:
 - **Scenario A: International user** 
   - [ ] [il8n/locale testing](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#internationalization-reference)
-  - [ ] [export scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#export) with LUKS device
-  - [ ] source [scenarios](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#sources)
-  - [ ] reply [scenarios](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#replies)
+  - [ ] [scenario: online mode](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#scenario-online-mode)
 - **Scenario B: Longstanding user** - Export scenarios (veracrypt, LUKS and print)
-  - [ ] pupulate submissions list with multiple file type previews (including zip files),
+  - [ ] populate submissions list with multiple file type previews (including zip files),
   - [ ] provision Veracrypt device according to [the docs](https://workstation.securedrop.org/en/stable/admin/provisioning_usb.html#creating-a-veracrypt-encrypted-drive)
   - [ ] [export scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#export) with Veracrypt device
   - [ ] provision LUKS device according to the [export docs](https://workstation.securedrop.org/en/stable/admin/provisioning_usb.html#creating-a-luks-encrypted-drive)
@@ -28,7 +26,8 @@ Possible way to break up testing:
 - **Scenario F: Occasionally-connected user**
   - [ ] network tests (Tor/JI)
   - [ ] going back and forth between an authenticated session and offline mode
-  - [ ] [offline mode scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#scenario-offline-mode-without-existing-data)
+  - [ ] [offline mode scenario without existing data](#scenario-offline-mode-without-existing-data)
+  - [ ] [offline mode scenario without existing data](#scenario-offline-mode-with-existing-data)
 
 
 Creative/exploratory testing:
