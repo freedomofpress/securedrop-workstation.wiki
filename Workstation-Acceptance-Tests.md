@@ -6,15 +6,15 @@ Also see https://drive.google.com/drive/u/0/folders/1lyk2V15e7amI9OxvgUK_YhYIUVN
 
 Possible way to break up testing:
 - **Scenario A: International user** 
-  - [ ] [il8n/locale testing](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#internationalization-reference)
-  - [ ] [scenario: online mode](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#scenario-online-mode)
+  - [ ] [il8n/locale testing](#internationalization-reference)
+  - [ ] [scenario: online mode](#scenario-online-mode)
   - [ ] [scenario: client and journalist interface both in use](#scenario-client-and-journalist-interface-both-in-use)
 - **Scenario B: Longstanding user** - Export scenarios (veracrypt, LUKS and print)
   - [ ] populate submissions list with multiple file type previews (including zip files),
-  - [ ] provision Veracrypt device according to [the docs](https://workstation.securedrop.org/en/stable/admin/provisioning_usb.html#creating-a-veracrypt-encrypted-drive)
-  - [ ] [export scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#export) with Veracrypt device
-  - [ ] provision LUKS device according to the [export docs](https://workstation.securedrop.org/en/stable/admin/provisioning_usb.html#creating-a-luks-encrypted-drive)
-  - [ ] [large dataset scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#scenario-large-dataset) (submit/download/view)
+  - [ ] provision Veracrypt device according to [the docs](#creating-a-veracrypt-encrypted-drive)
+  - [ ] [export scenario](#export) with Veracrypt device
+  - [ ] provision LUKS device according to the [export docs](#creating-a-luks-encrypted-drive)
+  - [ ] [large dataset scenario](#scenario-large-dataset) (submit/download/view)
 - **Scenario C - new user** (making notes on ease of use and usability, assume lack of Qubes mental model)
   - [ ] provisioning
   - [ ] updater testing
