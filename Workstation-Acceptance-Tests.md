@@ -8,6 +8,7 @@ Possible way to break up testing:
 - **Scenario A: International user** 
   - [ ] [il8n/locale testing](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#internationalization-reference)
   - [ ] [scenario: online mode](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#scenario-online-mode)
+  - [ ] [scenario: client and journalist interface both in use](#scenario-client-and-journalist-interface-both-in-use)
 - **Scenario B: Longstanding user** - Export scenarios (veracrypt, LUKS and print)
   - [ ] populate submissions list with multiple file type previews (including zip files),
   - [ ] provision Veracrypt device according to [the docs](https://workstation.securedrop.org/en/stable/admin/provisioning_usb.html#creating-a-veracrypt-encrypted-drive)
