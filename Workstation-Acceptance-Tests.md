@@ -7,18 +7,15 @@ Also see https://drive.google.com/drive/u/0/folders/1lyk2V15e7amI9OxvgUK_YhYIUVN
 Possible way to break up testing:
 - **Scenario A: International user** 
   - [ ] [il8n/locale testing](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#internationalization-reference)
-  - [ ] network tests (Tor/JI) - how do we simulate network conditions?
-  - [ ] large file sizes (submit/download/view)
-    - [ ] download large document (10+MB)
-    - [ ] view large document
+  - [ ] [export scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#export) with LUKS device
+  - [ ] source [scenarios](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#sources)
+  - [ ] reply [scenarios](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#replies)
 - **Scenario B: Longstanding user** - Export scenarios (veracrypt, LUKS and print)
   - [ ] pupulate submissions list with multiple file type previews (including zip files),
   - [ ] provision Veracrypt device according to [the docs](https://workstation.securedrop.org/en/stable/admin/provisioning_usb.html#creating-a-veracrypt-encrypted-drive)
   - [ ] [export scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#export) with Veracrypt device
   - [ ] provision LUKS device according to the [export docs](https://workstation.securedrop.org/en/stable/admin/provisioning_usb.html#creating-a-luks-encrypted-drive)
-  - [ ] [export scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#export) with LUKS device
-  - [ ] source [scenarios](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#sources)
-  - [ ] reply [scenarios](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#replies)
+  - [ ] [large dataset scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#scenario-large-dataset) (submit/download/view)
 - **Scenario C - new user** (making notes on ease of use and usability, assume lack of Qubes mental model)
   - [ ] provisioning
   - [ ] updater testing
@@ -29,6 +26,7 @@ Possible way to break up testing:
   - [ ] updater failures;
   - [ ] connectivity issues, unable to troubleshoot alone and process to request support
 - **Scenario F: Occasionally-connected user**
+  - [ ] network tests (Tor/JI)
   - [ ] going back and forth between an authenticated session and offline mode
   - [ ] [offline mode scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/Workstation-Acceptance-Tests#scenario-offline-mode-without-existing-data)
 
