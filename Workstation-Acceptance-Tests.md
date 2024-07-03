@@ -27,7 +27,7 @@ Possible way to break up testing:
   - [ ] network tests (Tor/JI)
   - [ ] going back and forth between an authenticated session and offline mode
   - [ ] [offline mode scenario without existing data](#scenario-offline-mode-without-existing-data)
-  - [ ] [offline mode scenario without existing data](#scenario-offline-mode-with-existing-data)
+  - [ ] [offline mode scenario with existing data](#scenario-offline-mode-with-existing-data)
 
 
 Creative/exploratory testing:
