@@ -1,0 +1,56 @@
+## SDW Test Scenario: Export and Print
+
+#### Login
+
+- [ ] when SecureDrop desktop icon is double-clicked, preflight updater is displayed
+- [ ] After preflight updater runs, when user clicks **Continue**, login dialog is displayed
+- In login dialog:
+  - [ ] valid credentials and 2FA can log in
+
+#### Export
+
+- When **Export** is first clicked on a submission:
+  - [ ] the "Preparing to export..." message is displayed
+  - [ ] the `sd-devices` VM is started
+  - [ ] the user is prompted to insert an Export USB
+  - [ ] On clicking **Cancel**, the prompt closes and the file is not exported
+- When **Export** is clicked on the submission again:
+  - [ ] the "Preparing to export..." message is displayed
+  - [ ] the user is prompted to insert an Export USB
+  - When the user inserts an invalid Export USB, attaches it to the sd-devices VM and clicks **Next**:
+    - [ ] a message is displayed indicating that the Export USB is invalid and
+    the user is prompted to insert a valid device
+- When **Export** is clicked on the submission again:
+  - [ ] the "Preparing to export..." message is displayed
+  - [ ] the user is prompted to insert an Export USB
+  - When the user inserts a valid Export USB, attaches it to the sd-devices VM, and clicks **Next**:
+    - [ ] the user is prompted for the Export USB's password if the (LUKS) device is locked
+    - [ ] the user is not prompted for the USB's password, if the (LUKS or VeraCrypt) device is unlocked
+    - [ ] the user is not prompted for the USB's password, if the (LUKS or VeraCrypt) device is unlocked and mounted
+  - When the user enters an invalid Export USB password and clicks **Next**:
+    - [ ] a failure message is displayed and the user is prompted to enter the password again
+  - When the user enters an valid Export USB password and clicks **Next**:
+    - [ ] the file is saved to the Export USB and a success message is shown
+  - When the user encounters error state(s) during export:
+    - [ ] a user-facing message (rather than an `EXPORT_ERROR_CODE` style message) is shown
+- When the user detaches the Export USB and mounts it on another VM or computer:
+  - [ ] the decrypted submission(s) is available in on the Export USB, in a directory `sd-export-<timestamp>/export_data`
+
+#### Print
+
+- When the user clicks **Print** on a downloaded submission:
+  - [ ] a "Preparing to print..." message is displayed
+  - [ ] the `sd-devices` VM is started
+  - [ ] the user is prompted to connect a supported printer
+- When the user connects a printer, attaches it to the `sd-devices` VM, and clicks **Continue**:
+  - [ ] a "Printing..." message is displayed
+  - [ ] the X Printer Panel dialog is displayed with the printer selected
+- When the user clicks **Print** in the X Printer Panel:
+  - [ ] the submission is printed successfully.
+- [ ] A multi-page document can be printed successfully
+
+#### Closing the client
+
+- When the user clicks the main window close button:
+  - [ ] the client exits.
+
