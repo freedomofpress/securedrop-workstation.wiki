@@ -3,10 +3,10 @@
 ### Updater
 
 - Disconnect network (either by disabling wireless connections in sys-net network widget or unplugging wired connection if in use)
-- [ ] when SecureDrop desktop icon is double-clicked, preflight updater is displayed but immediately fails with an error related to network access
+  - [ ] when SecureDrop desktop icon is double-clicked, preflight updater is displayed but immediately fails with an error related to network access
 - Close updater and reconnect to network
-- [ ] when SecureDrop desktop icon is double-clicked, preflight updater is displayed and prompts to complete update
-- [ ] Update can be started and completed successfully.
+  - [ ] when SecureDrop desktop icon is double-clicked, preflight updater is displayed and prompts to complete update
+  - [ ] Update can be started and completed successfully.
 
 
 ### Online Mode
