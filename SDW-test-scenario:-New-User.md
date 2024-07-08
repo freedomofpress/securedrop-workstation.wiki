@@ -1,13 +1,13 @@
-- **Scenario C - new user** (making notes on ease of use and usability, assume lack of Qubes mental model)
-  - [ ] updater testing, including failure situations
-  - [ ] [scenario: online mode](#scenario-online-mode)
-  - [ ] [scenario: client and journalist interface both in use](#scenario-client-and-journalist-interface-both-in-use)
-
 ## SDW Test Scenario: New User
 
 ### Updater
 
-- TK
+- Disconnect network (either by disabling wireless connections in sys-net network widget or unplugging wired connection if in use)
+- [ ] when SecureDrop desktop icon is double-clicked, preflight updater is displayed but immediately fails with an error related to network access
+- Close updater and reconnect to network
+- [ ] when SecureDrop desktop icon is double-clicked, preflight updater is displayed and prompts to complete update
+- [ ] Update can be started and completed successfully.
+
 
 ### Online Mode
 
@@ -57,8 +57,6 @@
   - [ ] two replies added immediately after each other are ordered correctly
 
 #### Submissions
-
-> For sample files in different formats, see [this GDrive folder](https://drive.google.com/drive/u/0/folders/1lyk2V15e7amI9OxvgUK_YhYIUVNDWJo0).
 
 ##### Preview
 
@@ -151,3 +149,52 @@
   - [ ] the client exits.
 
 ### JI also in use
+
+> **Note:** this scenario requires access to the *Journalist Interface* (JI) via
+> Tor Browser. If the scenario is being tested on Qubes, the JI address can be found
+> in `sd-whonix` in `/usr/local/etc/torrc.d/50_user.conf`. See https://github.com/freedomofpress/securedrop-workstation/wiki/Developer-Tips#how-to-connect-to-the-journalist-interface-in-qubes for instructions on how to connect to the JI in a VM.
+
+#### Login
+
+- [ ] when SecureDrop desktop icon is double-clicked, preflight updater is displayed
+- [ ] After preflight updater runs, when user clicks **Continue**, login dialog is displayed
+- after valid login to client:
+  - [ ] the login dialog closes
+  - [ ] source data is downloaded and source list is populated
+  - [ ] user is prompted for GPG key access
+  - [ ] submissions and replies are decrypted
+  - [ ] the source list is displayed but no sources are selected by default
+  - [ ] the conversation view is not populated
+- when the JI address is visited in Tor Browser:
+  - [ ] JI login page is displayed
+- after valid login to JI using same account as for client:
+  - [ ] sources page is displayed, containing the same sources as the client (order may differ)
+
+#### Sources, replies, submissions
+
+- when a source is starred in the client:
+  - [ ] the source is also starred in the JI after a page reload
+- when a starred source is unstarred in the JI:
+  - [ ] the source is also unstarred in the client after next sync.
+- when a reply is sent to a source via the client:
+ - [ ] the reply is visible in the JI and can be viewed by the source in the Source Interface
+- when a reply is sent to a source via the JI:
+  - [ ] the reply is visible in the source conversation view after next sync
+- when the journalist account used to reply is deleted by an admin in the JI:
+  - [ ] the next sync is successful
+  - [ ] the reply is visible in the conversation view
+  - [ ] the journalist's details are deleted from the client database
+- when a reply is deleted by a source:
+  - [ ] the reply still appears in the client, with no "read/deleted by source" indicator (until https://github.com/freedomofpress/securedrop-client/issues/889 is resolved)
+- when an individual file submission is deleted in the JI:
+  - [ ] the submission is no longer listed in the conversation view
+  - [ ] the submission files are deleted from the client data directory
+- when an individual message is deleted in the JI:
+  - [ ] the message is no longer listed in the conversation view
+  - [ ] the messages are deleted from the client database
+- when a source is deleted in the JI:
+  - [ ] the source is no longer listed in the client after next sync
+  - [ ] files associated with the source are no longer present in the  client data directory
+- when a source is deleted in the client:
+  - [ ] the source is no longer listed in the JI after a page reload
+
