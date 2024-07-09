@@ -1,4 +1,4 @@
-## SDW Test Scenario: New User
+## SDW Test Scenario: Basic Functionality
 
 ### Updater
 
@@ -97,7 +97,7 @@
    - [ ] "Download all" is available
    - [ ] "Export all" is available
    - [ ] "Export all" shows a modal warning when not all files have been downloaded prior to export
-       - [ ] Accepting the warning opens the export dialog (there is a known UI bug with export dialog size when the dialog is launched this way)
+       - [ ] Accepting the warning opens the export dialog 
   - [ ] "Export conversation transcript" generates and exports a plaintext transcript that includes message text and file information
       - [ ] For downloaded files, the filename as submitted is included in the transcript
 
