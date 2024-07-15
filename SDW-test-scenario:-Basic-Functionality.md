@@ -92,15 +92,6 @@
    - [ ] Individual files can be extracted and previewed
    - [ ] when FileRoller is closed, the dispVM shuts down
 
-###### Batch submission actions
-- For a given source:
-   - [ ] "Download all" is available
-   - [ ] "Export all" is available
-   - [ ] "Export all" shows a modal warning when not all files have been downloaded prior to export
-       - [ ] Accepting the warning opens the export dialog 
-  - [ ] "Export conversation transcript" generates and exports a plaintext transcript that includes message text and file information
-      - [ ] For downloaded files, the filename as submitted is included in the transcript
-
 #### Closing the client
 
 - When the user clicks the main window close button:
