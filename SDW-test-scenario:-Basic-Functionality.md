@@ -1,5 +1,11 @@
 ## SDW Test Scenario: Basic Functionality
 
+
+Setup:
+> - server is available and contains source test data
+> - test instance contains several sources, including some with files & some with HTML characters in messages
+
+
 ### Updater
 
 - Disconnect network (either by disabling wireless connections in sys-net network widget or unplugging wired connection if in use)
