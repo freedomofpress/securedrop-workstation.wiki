@@ -2,8 +2,8 @@
 
 
 Setup:
-> - server is available and contains source test data
-> - test instance contains several sources, including some with files & some with HTML characters in messages
+- [ ] server is available and contains source test data
+- [ ] test instance contains several sources, including some with files & some with HTML characters in messages
 
 
 ### Updater
