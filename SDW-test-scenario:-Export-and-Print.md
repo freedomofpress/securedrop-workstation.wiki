@@ -36,6 +36,17 @@
 - When the user detaches the Export USB and mounts it on another VM or computer:
   - [ ] the decrypted submission(s) is available in on the Export USB, in a directory `sd-export-<timestamp>/export_data`
 
+
+###### Batch submission actions
+- For a given source:
+   - [ ] "Download all" is available
+   - [ ] "Export all" is available
+   - [ ] "Export all" shows a modal warning when not all files have been downloaded prior to export
+       - [ ] Accepting the warning opens the export dialog (there is a known UI bug with export dialog size when the dialog is launched this way)
+  - [ ] "Export conversation transcript" generates and exports a plaintext transcript that includes message text and file information
+      - [ ] For downloaded files, the filename as submitted is included in the transcript
+   
+
 #### Print
 
 - When the user clicks **Print** on a downloaded submission:
