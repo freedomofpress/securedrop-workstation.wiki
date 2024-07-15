@@ -1,5 +1,10 @@
 ## SDW Test Scenario: Export and Print
 
+Setup:
+- [ ] the `sd-devices` VM is not running (shut down manually if necessary)
+- [ ] a supported printer is available, but not attached.
+- [ ] all VMs are up-to-date
+
 #### Login
 
 - [ ] when SecureDrop desktop icon is double-clicked, preflight updater is displayed
