@@ -24,9 +24,7 @@ Possible way to break up testing:
 - **Scenario F: Occasionally-connected user**
   - [ ] network tests (Tor/JI)
   - [ ] going back and forth between an authenticated session and offline mode
-  - [ ] [offline mode scenario without existing data](#scenario-offline-mode-without-existing-data)
-  - [ ] [offline mode scenario with existing data](#scenario-offline-mode-with-existing-data)
-
+  - [ ] [occasionally connected user scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/SDW-Test-Senario:-Occasionally-Connected-User)
 
 Creative/exploratory testing:
 Beyond the test plan, it's helpful to be a bit creative in a way that simulates a normal user - with emphasis on the last part. (Clicking a button a few times to see if there are any adverse effects on the UI - helpful! Using an automated framework to spam the GUI with hundreds of clicks per second to see what happens - less helpful!). Document any exploratory testing, impressions and observations, and ideally, include steps for others to reproduce your findings.
