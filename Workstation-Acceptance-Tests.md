@@ -10,7 +10,7 @@ Possible way to break up testing:
 - **Scenario B: Longstanding user** - Export scenarios (veracrypt, LUKS and print)
   - [ ] populate submissions list with multiple file type previews (including zip files),
   - [ ] [export and print scenarios](SDW-test-scenario:-Large-Datasets)
-  - [ ] [large dataset scenario](#scenario-large-dataset) (submit/download/view)
+  - [ ] [large dataset scenario](https://github.com/freedomofpress/securedrop-workstation/wiki/SDW-test-scenario:-Large-Datasets) (submit/download/view)
 - **Scenario C - new user** (making notes on ease of use and usability, assume lack of Qubes mental model)
   - [ ] updater testing, including failure situations
   - [ ] [scenario: Basic Functionality](https://github.com/freedomofpress/securedrop-workstation/wiki/SDW-test-scenario:-Basic-Functionality)
