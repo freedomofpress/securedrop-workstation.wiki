@@ -51,9 +51,6 @@ Some of these may be a bit time-consuming, so we typically have a subset of devs
 
 The Qubes scenarios are tracked in the [requirements tracing document](https://docs.google.com/document/d/1HA9U-PZtMm7NdcYBy7D724svu1HVF0zZtSyjEL0OkbM/edit?usp=sharing). This is an effort to ensure most (if not all system functionality) is covered by QA / automated tests. This temporarily lives in a google doc, but the goal to move it to the repository itself and have each requirement mapped to its implementation and respective test with the help of a tool like [OpenFastTrace](https://github.com/itsallcode/openfasttrace/).
 
-## Client scenarios
-Some client tests do not require being run in a SecureDrop Workstation environment. The list of scenarios below is a complete list for full acceptance testing, which should be done in the supported target Qubes environment.
-
 ## Release-specific test plans
 
 Some of the tests below should be incorporated into main test plan after the release, while others will not need to be re-tested with each release.
