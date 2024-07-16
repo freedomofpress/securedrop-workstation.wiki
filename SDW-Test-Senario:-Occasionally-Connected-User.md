@@ -8,8 +8,6 @@
 > - test data includes at least one previously downloaded submission 
 > - test data includes at least one undownloaded submission
 > - `~/.securedrop_client/data` in `sd-app` is empty, and `~/.securedrop_client/svs.sqlite` does not exist (do not delete the entire `~/.securedrop_client` directory)
-> - the `sd-devices` VM is not running (shut down manually if necessary)
-> - a supported printer is available, but not attached.
 
 #### Offline to Online
 
