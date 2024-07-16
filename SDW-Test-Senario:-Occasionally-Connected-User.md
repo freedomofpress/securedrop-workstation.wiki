@@ -40,8 +40,6 @@
 > - test data includes at least one previously downloaded submission 
 > - test data includes at least one undownloaded submission
 > - client data directory has been synced with server in a previous login
-> - the `sd-devices` VM is not running (shut down manually if necessary)
-> - a supported printer is available, but not attached.
 
 #### Offline to Online
 
