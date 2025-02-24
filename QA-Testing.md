@@ -1,6 +1,6 @@
 _**The following instructions are for Release QA processes only and should not be used on production hardware or in production contexts.**_
 
-# Build Variants/Environments
+## Build Variants/Environments
 Three scenarios are supported through the `environment` key in `config.json`:
 * **prod**: (yum.securedrop.org, apt.freedom.press)
 * **staging**: (yum-test.securedrop.org, apt-test.freedom.press)
@@ -31,8 +31,9 @@ Upgrade testing tests 2 things: that the new RPM is successfully installed on to
 * If you are also testing VM changes (debian packages) at the same time, stop here before continuing and make the needed adjustments to the apt repo (below). 
 * Run the updater: `sdw-updater --skip-delta 0`.
 
-
 # VM testing
+(Test Debian packages in VMs such as securedrop-client, proxy, log, etc)
+
 ## Testing RCs
 * Staging setup: `make staging`.
 
@@ -40,7 +41,8 @@ Upgrade testing tests 2 things: that the new RPM is successfully installed on to
 ### Clean install
 * Download and install the latest production RPM according to official docs (see above).
 * Edit `/srv/salt/securedrop_salt/sd-default-config.yml` to point to `apt-qa.freedom.press`.
-* Copy `/srv/salt/securedrop_salt/
+* in `/srv/salt/securedrop_salt/apt_freedom_press.sources.j2`, change the apt repo to https://apt-qa.freedom.press
+* copy `/srv/salt/securedrop_salt/apt_freedom_press.sources.j2` to `/srv/salt/securedrop_salt/apt-qa_freedom_press.sources.j2`, and edit the path in `/srv/salt/securedrop_salt/sd-default.config.yml`
 
 ### Upgrade testing
 * Start from a production installation, verifying basic functionality.
