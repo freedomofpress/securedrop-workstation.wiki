@@ -78,6 +78,12 @@ Failing printing - empty printer tray (no sheets left):
   - [ ] A notification on the top-right corner of the screen is visible indicating the error
   - [ ] A new printer icon in the tray menu (in red). When clicked it shows the print queue and error status.
 
+###### Batch submission actions
+- For a given source:
+   - [ ] "Print Transcript" is available
+  - [ ] "Print conversation transcript" generates and prints a plaintext transcript that includes message text and file information
+      - [ ] For downloaded files, the filename as submitted is included in the transcript
+   
 #### Closing the client
 
 - When the user clicks the main window close button:
