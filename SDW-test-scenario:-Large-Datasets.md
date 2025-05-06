@@ -50,6 +50,7 @@
 #### Preview
 
 - when **Download** is clicked on a submission:
+  - [ ] progress bar is visible along with a percentage while downloading
   - [ ] the submission is downloaded and decrypted
   - [ ] the Download button is replaced with **Print** and **Export** options
   - [ ] the submission filename is displayed.
@@ -65,7 +66,6 @@
    - [ ] when the submission filename is clicked, a dispVM is started.
    - [ ] after the dispVM starts, the submission is displayed in Image Viewer
    - [ ] when evince is closed, the dispVM shuts down
-
 
 #### Export
 
