@@ -53,17 +53,30 @@ Setup:
    
 
 #### Print
-
+Printing a simple text file:
 - When the user clicks **Print** on a downloaded submission:
   - [ ] a "Preparing to print..." message is displayed
   - [ ] the `sd-devices` VM is started
   - [ ] the user is prompted to connect a supported printer
 - When the user connects a printer, attaches it to the `sd-devices` VM, and clicks **Continue**:
-  - [ ] a "Printing..." message is displayed
-  - [ ] the X Printer Panel dialog is displayed with the printer selected
-- When the user clicks **Print** in the X Printer Panel:
+  - [ ] a print dialog is displayed (not X Printer Panel) with no printer selected
+- When the user clicks **Print**:
+  - [ ] Print dialog disappears and the main client application is in focus
   - [ ] the submission is printed successfully.
-- [ ] A multi-page document can be printed successfully
+- When choosing other print settings (double-sided, black-and-white, etc.)
+  - [ ] they are applied
+
+Printing a multi-page Word document:
+  - [ ] a "Printing..." message is displayed
+  - [ ] after some seconds a print dialog shows up with a printer available
+  - [ ] Selecting a page-range of "1,3-4" shows a dialog message about this not being possible (due to [upstream bug](https://gitlab.gnome.org/GNOME/gtk/-/issues/7527#note_2431059))
+  - [ ] Selecting page-range "1-3" prints the first 3 pages
+
+Failing printing - empty printer tray (no sheets left):
+  - [ ] (optional) After selecting the printer and giving it some seconds, it indicates that the printer is out of sheets
+  - [ ] Clicking print makes the print dialog go away
+  - [ ] A notification on the top-right corner of the screen is visible indicating the error
+  - [ ] A new printer icon in the tray menu (in red). When clicked it shows the print queue and error status.
 
 #### Closing the client
 
