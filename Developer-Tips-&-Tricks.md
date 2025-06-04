@@ -71,7 +71,13 @@ sudo qubesctl --show-output --skip-dom0 --targets VM_NAME state.highstate
 
 To learn more, see https://github.com/freedomofpress/securedrop-workstation/blob/main/scripts/provision-all#L16.
 
-## Log into `securedrop-client` with any password+totp value
+## Log in faster on `securedrop-client` 
+
+### Option A) make run-client
+
+If you are running a development environment and have the securedrop-workstation code in dom0, run `make run-client`.
+
+### Option B) Server chage - with any password+totp value
 
 In the [login](https://github.com/freedomofpress/securedrop/blob/develop/securedrop/models.py#L661) method at the `Journalist` class in `models.py`, you can add `return user` as soon as you get the user object (instead of checking password/totp). This will allow the client to login with any 14+ password and 1 char totp.
 
