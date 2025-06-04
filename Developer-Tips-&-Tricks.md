@@ -112,14 +112,13 @@ Development machines only: To quickly test or preview changes to the client repo
 - (in `dom0`) editing the `/etc/qubes-rpc/policy/qubes.ClipboardPaste` RPC policy to allow copy/paste in and out of the sd-app VM (optional, useful for development)
 - installing `git` and `python3-vev` in the `sd-small-buster-template` (so you can use them persistently in `sd-app`), then adding a NetVM (e.g. sys-firewall) to `sd-app` and cloning the client repo (useful for reviewing PRs or applying diffs [that facilitate QA](https://github.com/freedomofpress/securedrop-client/wiki/QA#basic-client-testing)). See [Step 8 of the Staging setup instructions](https://github.com/freedomofpress/securedrop-client#staging-environment)
   
-## Debugging RPC failures
-To see all recent qrexec failures, run in dom0:
+## Debugging RPC
+To see all recent qrexec policy calls, run in dom0:
 
 ```
-sudo journalctl -a -b | grep -F qrexec:
+sudo journalctl -u qubes-qrexec-policy-daemon -f
 ```
 
-You can add `-f` to the `journalctl` command and re-run the failing action to monitor results in real-time.
 ## Qubes Salt cheatsheet
 
 ```
