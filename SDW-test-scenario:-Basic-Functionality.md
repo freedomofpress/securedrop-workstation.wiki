@@ -13,7 +13,7 @@ Setup:
 - Close updater and reconnect to network
   - [ ] when SecureDrop desktop icon is double-clicked, preflight updater is displayed and prompts to complete update
   - [ ] Update can be started and completed successfully.
-
+- [ ] When launcher or updater launch SecureDrop Workstation, sd-proxy is already on, or starts with sd-app (sd-proxy doesn't wait for the login attempt to boot up) 
 
 ### Online Mode
 
