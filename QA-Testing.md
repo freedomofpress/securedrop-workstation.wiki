@@ -27,8 +27,6 @@ Upgrade testing tests 2 things: that the new RPM is successfully installed on to
 * Start from a clean installation of the last production RPM release. Do not switch from an old staging setup to a prod setup; uninstall/unconfigure all VMs, RPC policies, etc (`sdw-admin --uninstall`) and be sure that your `config.json` file has the production environment specified if you are reusing this file. Reboot the machine. Ensure basic functionality (VMs boot, basic usage works). 
 * Edit `/etc/yum.repos.d/securedrop-workstation.repo` to point to `yum-qa` instead of `yum`
 * Edit `/srv/salt/securedrop_salt/sd-default-config.yml` to do the same (in `prod` config).
-* Edit `/srv/salt/securedrop_salt/apt_freedom_press.sources.j2`: change the apt repo to `https://apt-qa.freedom.press` 
-* Copy `/srv/salt/securedrop_salt/apt_freedom_press.sources.j2` to `/srv/salt/securedrop_salt/apt-qa_freedom_press.sources.j2`, and edit the path in `/srv/salt/securedrop_salt/sd-default.config.yml`. 
 * If any Salt runs have occurred since boot time (they should not have if following this test plan), reboot the machine or run `sudo qubesctl saltutil.clear_cache && sudo qubesctl saltutil.sync_all`
 * If you are also testing VM changes (debian packages) at the same time, stop here before continuing and make the needed adjustments to the apt repo (below). 
 * Run the updater: `sdw-updater --skip-delta 0`.
