@@ -17,9 +17,9 @@ QA involves testing dom0 (rpm) packages, VM (deb) packages, or both.
 
 ## Pre-release QA (production packages)
 ### Clean Installation
-* Start from clean QubesOS install. Use official install docs at workstation.securedrop.org to download and import the production signing key.
-* Follow the official documentation, but replace `yum.securedrop.org` with `yum-qa.securedrop.org` when downloading the RPM.
-* If you are also testing VM changes (debian packages) at the same time, stop here before continuing and make the needed adjustments to the apt repo (below).
+* Start from clean Qubes OS install. Use official install docs at workstation.securedrop.org to install the `securedrop-workstation-keyring` package from Qubes-Contrib.
+* Manually edit the `/etc/yum.repos.d/securedrop-workstation-dom0.repo` file to point to `yum-qa.securedrop.org`.
+* If you are also testing VM changes (debian packages) at the same time, stop here before continuing and make the needed adjustments to the apt repo (below) (TODO update once [#1449](https://github.com/freedomofpress/securedrop-workstation/pull/1449) is merged).
 * Proceed with installation.
 
 ### Upgrade testing
