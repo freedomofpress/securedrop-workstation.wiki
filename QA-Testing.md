@@ -22,7 +22,7 @@ QA involves testing dom0 (rpm) packages, VM (deb) packages, or both.
 
 ### Upgrade testing
 * Have latest production version installed
-* ./scripts/bootstrap-keyring.py --env staging
+* `./scripts/bootstrap-keyring.py --env staging`
 * Run updater: `sdw-update --skip-delta 0`
 
 ## Pre-release QA (production packages)
