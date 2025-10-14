@@ -12,8 +12,18 @@ One additional scenario is supported manually (instructions follow):
 QA involves testing dom0 (rpm) packages, VM (deb) packages, or both.
 
 # dom0 testing (securedrop-workstation-dom0-config)
+
 ## Testing RCs
+
+### Clean Installation
+* Have a recent copy of the `securedrop-workstation` repo in dom0 (doesn't need git working)
+* Set up `config.json` and `sd-journalist.sec` in `securedrop-workstation/`
 * Staging setup: `make staging`
+
+### Upgrade testing
+* Have latest production version installed
+* ./scripts/bootstrap-keyring.py --env staging
+* Run updater: `sdw-update --skip-delta 0`
 
 ## Pre-release QA (production packages)
 ### Clean Installation
