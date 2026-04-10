@@ -2,6 +2,7 @@
 
 Setup:
 - [ ] the `sd-devices` VM is not running (shut down manually if necessary)
+- [ ] the `sd-printers` VM is not running (shut down manually if necessary)
 - [ ] a supported printer is available, but not attached.
 - [ ] all VMs are up-to-date
 
@@ -56,9 +57,9 @@ Setup:
 Printing a simple text file:
 - When the user clicks **Print** on a downloaded submission:
   - [ ] a "Preparing to print..." message is displayed
-  - [ ] the `sd-devices` VM is started
+  - [ ] the `sd-printers` VM is started
   - [ ] the user is prompted to connect a supported printer
-- When the user connects a printer, attaches it to the `sd-devices` VM, and clicks **Continue**:
+- When the user connects a printer, attaches it to the `sd-printers` VM, and clicks **Continue**:
   - [ ] a print dialog is displayed (not X Printer Panel) with no printer selected
 - When the user clicks **Print**:
   - [ ] Print dialog disappears and the main client application is in focus
