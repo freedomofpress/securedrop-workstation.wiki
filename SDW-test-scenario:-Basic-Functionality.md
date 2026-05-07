@@ -33,7 +33,6 @@ Setup:
 - after valid login:
   - [ ] the login dialog closes
   - [ ] source data is downloaded and source list is populated
-  - [ ] user is prompted for GPG key access
   - [ ] submissions and replies are decrypted
   - [ ] the source list is displayed but no sources are selected by default
   - [ ] the conversation view is not populated
