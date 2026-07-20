@@ -50,6 +50,7 @@ Upgrade testing tests 2 things: that the new RPM is successfully installed on to
 ## Pre-release QA (prod packages)
 ### Clean install
 In dom0 run:
+  * (ensure no prior SD keyrings installed: `sudo dnf remove securedrop-workstation-keyring*`)
   * `sudo qubes-dom0-update -y qubes-repo-contrib`
   * `sudo qubes-dom0-update --clean -y securedrop-workstation-keyring`
   * `sudo sed -i 's|://yum.|://yum-qa.|g' /etc/yum.repos.d/securedrop-workstation-dom0.repo`
