@@ -53,9 +53,9 @@ In dom0 run:
   * (ensure no prior SD keyrings installed: `sudo dnf remove securedrop-workstation-keyring*`)
   * `sudo qubes-dom0-update -y qubes-repo-contrib`
   * `sudo qubes-dom0-update --clean -y securedrop-workstation-keyring`
-  * `sudo sed -i 's|://yum.|://yum-qa.|g' /etc/yum.repos.d/securedrop-workstation-dom0.repo`
+  * `sudo sed -i 's/yum./yum-qa./g' /etc/yum.repos.d/securedrop-workstation-dom0.repo`
   * `sudo qubes-dom0-update --clean -y securedrop-workstation-dom0-config`
-  * `sudo sed -i 's|://apt.|://apt-qa.|g' /srv/salt/securedrop_salt/apt_freedom_press.sources.j2`
+  * `sudo sed -i 's/apt./apt-qa./g' /srv/salt/securedrop_salt/apt_freedom_press.sources.j2`
   * `sudo dnf -y remove qubes-repo-contrib`
 
 ### Upgrade testing
