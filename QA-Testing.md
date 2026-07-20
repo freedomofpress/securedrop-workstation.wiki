@@ -49,8 +49,13 @@ Upgrade testing tests 2 things: that the new RPM is successfully installed on to
 
 ## Pre-release QA (prod packages)
 ### Clean install
-* Download and install the final RPM artifact.
-* in `/srv/salt/securedrop_salt/apt_freedom_press.sources.j2`, change the apt repo to https://apt-qa.freedom.press
+In dom0 run:
+  * `sudo qubes-dom0-update -y qubes-repo-contrib`
+  * `sudo qubes-dom0-update --clean -y securedrop-workstation-keyring`
+  * `sudo sed -i 's|://yum.|://yum-qa.|g' /etc/yum.repos.d/securedrop-workstation-dom0.repo`
+  * `sudo qubes-dom0-update --clean -y securedrop-workstation-dom0-config`
+  * `sudo sed -i 's|://apt.|://apt-qa.|g' /srv/salt/securedrop_salt/apt_freedom_press.sources.j2`
+  * `sudo dnf -y remove qubes-repo-contrib`
 
 ### Upgrade testing
 * Start from a production installation, verifying basic functionality.
