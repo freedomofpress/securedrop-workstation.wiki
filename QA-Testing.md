@@ -62,7 +62,10 @@ In dom0 run:
   * `sudo qubes-dom0-update --clean -y securedrop-workstation-dom0-config`
   * **ONLY in combined release**:
     * `sudo sed -i 's/apt./apt-qa./g' /srv/salt/securedrop_salt/apt_freedom_press.sources.j2`
-    * `sudo dnf -y remove qubes-repo-contrib`
+    * `sudo sed -i 's/apt_freedom_press.sources/apt-qa_freedom_press.sources/g' /srv/salt/securedrop_salt/sd-default-config.yml`
+    * `sudo cp /srv/salt/securedrop_salt/{apt,apt-qa}_freedom_press.sources.j2`
+    * `sudo sed -i 's/apt./apt-qa./g' /srv/salt/securedrop_salt/apt-qa_freedom_press.sources.j2`
+  * `sudo dnf -y remove qubes-repo-contrib`
   * `sudo sdw-admin --apply`
 
 ### Upgrade testing
