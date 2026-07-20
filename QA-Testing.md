@@ -50,9 +50,7 @@ Upgrade testing tests 2 things: that the new RPM is successfully installed on to
 ## Pre-release QA (prod packages)
 ### Clean install
 * Download and install the latest production RPM according to official docs (see above).
-* Edit `/srv/salt/securedrop_salt/sd-default-config.yml` to point to `apt-qa.freedom.press`.
 * in `/srv/salt/securedrop_salt/apt_freedom_press.sources.j2`, change the apt repo to https://apt-qa.freedom.press
-* copy `/srv/salt/securedrop_salt/apt_freedom_press.sources.j2` to `/srv/salt/securedrop_salt/apt-qa_freedom_press.sources.j2`, and edit the path in `/srv/salt/securedrop_salt/sd-default.config.yml`
 
 ### Upgrade testing
 * Start from a production installation, verifying basic functionality.
