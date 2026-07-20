@@ -49,7 +49,7 @@ Upgrade testing tests 2 things: that the new RPM is successfully installed on to
 
 ## Pre-release QA (prod packages)
 ### Clean install
-* Download and install the latest production RPM according to official docs (see above).
+* Download and install the final RPM artifact.
 * in `/srv/salt/securedrop_salt/apt_freedom_press.sources.j2`, change the apt repo to https://apt-qa.freedom.press
 
 ### Upgrade testing
