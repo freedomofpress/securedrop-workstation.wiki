@@ -21,8 +21,13 @@ QA involves testing dom0 (rpm) packages, VM (deb) packages, or both.
 * Staging setup: `make staging`
 
 ### Upgrade testing
+* `sudo dnf remove securedrop-workstation-keyring-{dev,staging}`
 * Have latest production version installed
 * `./scripts/bootstrap-keyring.py --env staging`
+* **ONLY** if doing combined release (with client)
+  * `make configure-env-staging`  (note: this expects a config.json and sd-journalist.sec in the local dom0 workstation repo)
+(normally, but skipped this time)
+  * `./scripts/switch-apt-source.sh staging` (**unless**: release where Debian templates replaced)
 * Run updater: `sdw-updater --skip-delta 0`
 
 ## Pre-release QA (production packages)
