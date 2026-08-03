@@ -2,9 +2,12 @@ _**The following instructions are for Release QA processes only and should not b
 
 ## Build Variants/Environments
 Three scenarios are supported through the `environment` key in `config.json`:
-* **prod**: (yum.securedrop.org, apt.freedom.press)
-* **staging**: (yum-test.securedrop.org, apt-test.freedom.press)
-* **dev**: (local RPM, apt-test.freedom.press nightlies)
+
+| Environment | Repo URL (dom0)         | Repo URL (qubes)                 |
+|-------------|-------------------------|----------------------------------|
+| **prod**    | yum.securedrop.org      | apt.freedom.press                |
+| **staging** | yum-test.securedrop.org | apt-test.freedom.press           |
+| **dev**     | local RPM               | apt-test.freedom.press nightlies | 
 
 One additional scenario is supported manually (instructions follow):
 * **pre-release QA** (production packages on yum-qa.securedrop.org and apt-qa.freedom.press)
