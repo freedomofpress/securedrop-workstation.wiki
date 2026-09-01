@@ -26,7 +26,8 @@ QA involves testing dom0 (rpm) packages, VM (deb) packages, or both.
 ### Upgrade testing
 * `sudo dnf remove securedrop-workstation-keyring-{dev,staging}`
 * Have latest production version installed
-* `./scripts/bootstrap-keyring.py --env staging`
+* `./scripts/bootstrap-keyring.py --env staging` 
+* `make configure-env-staging` [added during 1.9.0 QA]
 * **ONLY** if doing combined release (with client)
   * `make configure-env-staging`  (note: this expects a config.json and sd-journalist.sec in the local dom0 workstation repo)
 (normally, but skipped this time)
